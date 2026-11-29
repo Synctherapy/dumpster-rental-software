@@ -80,3 +80,68 @@ artefact. Trust the numbers above zero; discount the zeros.
    impression dispatch cluster and the 266 impression fleet cluster are
    counted events, not estimates. Nothing in the keyword-tool critique
    touches them.
+
+---
+
+# Reddit cluster, Ubersuggest + Google autocomplete, Nov 29 2026
+
+Run with Search Console set aside, as a clean read on the Reddit pattern.
+Autocomplete matters more than volume here: an autocomplete string exists
+because people type it, which sidesteps the advertiser-threshold problem.
+
+## Reddit terms that carry measurable volume
+
+| Keyword | Volume/mo | SEO difficulty |
+|---|---|---|
+| junk removal business reddit | 110 | 30 |
+| **starting a dumpster rental business reddit** | **50** | 30 |
+| dumpster rental business reddit | 40 | 30 |
+| starting a junk removal business reddit | 30 | 30 |
+| dumpster rental reddit | 30 | 30 |
+
+## Reddit terms that measure zero
+
+dumpster rental software reddit · best dumpster rental software reddit ·
+do i need dumpster rental software reddit ·
+how to switch dumpster rental software reddit · roll off dumpster business reddit ·
+roll off business reddit · cost of dumpster rental reddit ·
+roll off dumpster rental reddit · best dumpster rental reddit ·
+affordable dumpster rental reddit · junk removal vs dumpster rental reddit
+
+## Real autocomplete strings with no volume attached
+
+Google completes all of these, so they are typed, whatever the tool reports:
+
+is dumpster rental a good business reddit · are roll off dumpsters profitable
+reddit · roll off dumpster cost reddit · reddit roll off dumpster business ·
+dumpster company reddit · dumpster rental company reddit · dumpster cleaning
+business reddit · dumpster app reddit · how often do dumpsters get emptied
+reddit · is junk removal business profitable reddit · junk removal business
+profit reddit · junk removal business startup cost reddit · are junk removal
+companies profitable reddit · how do junk removal companies make money reddit
+
+## The finding
+
+**The Reddit demand in this market sits on the business side, not the software
+side.** Every term with measurable volume is about running or starting a
+hauling business. Every software-flavoured Reddit term is zero, and
+autocomplete does not complete them either.
+
+That inverts the two pages in the spec:
+
+| Spec page | Target | Volume | Verdict |
+|---|---|---|---|
+| 4.9 Starting a dumpster rental business (Reddit) | starting a dumpster rental business reddit | **50/mo** | validated |
+| 4.8 Dumpster rental software (Reddit) | dumpster rental software reddit | **0** | not validated |
+
+The spec treats 4.8 as the primary page, at about 500 words, and the one
+section 7's bridge pages hang off. The data says 4.9 should lead.
+
+Two further notes:
+
+- **Difficulty is 30, not 4, on everything with real volume.** The zero-volume
+  terms scored 4 because nothing competes for them. A 30 means real Reddit
+  threads hold those results, which is the actual contest.
+- **"junk removal business reddit" at 110 a month is the largest term in the
+  adjacent space.** Many roll-off haulers also run junk removal, so it is a
+  plausible third page, though it is a step away from the product.
