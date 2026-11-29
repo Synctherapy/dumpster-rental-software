@@ -56,6 +56,16 @@ const articles = [
     icon: ShieldCheck,
   },
   {
+    title: 'Roll-Off Fleet Software: What Small Haulers Actually Need',
+    slug: '/blog/roll-off-fleet-software',
+    excerpt:
+      'The four jobs roll-off fleet software has to do (booking, dispatch, drivers, billing), and why the market has split between flat-price tools and quote-only per-truck platforms.',
+    readTime: '5 min read',
+    date: 'Nov 2026',
+    category: 'Software Buying',
+    icon: Truck,
+  },
+  {
     title: 'Dumpster Rental Profit Margins: Real Financial Benchmarks for Haulers',
     slug: '/blog/dumpster-rental-profit-margins',
     excerpt:
@@ -144,6 +154,9 @@ export default function BlogHubPage() {
             Test your landfill overage rates, calculate monthly software savings, or copy our free customizable customer contract template.
           </p>
           <div className="flex flex-wrap items-center gap-3">
+            <Link href="/faq" className="btn btn-secondary text-xs">
+              Dumpster Rental Software FAQ
+            </Link>
             <Link href="/tools/tonnage-calculator" className="btn btn-orange text-xs">
               Tonnage &amp; Overage Calculator
             </Link>

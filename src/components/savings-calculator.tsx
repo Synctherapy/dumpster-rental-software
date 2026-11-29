@@ -64,7 +64,7 @@ const COMPETITORS: Record<string, CompetitorProfile> = {
     monthlyBase: 200,
     perTruckMonthly: 0,
     setupFee: 299,
-    notes: 'Priced by container count: Launch $79.99/mo, Core $199.95/mo, Premium $279.95/mo; $299 website build on Core/Premium. Driver app on App Store/Google Play.',
+    notes: 'Priced by can count: Launch $79.95/mo, Standard $195.95/mo (up to 20 cans), Pro $279.95/mo. Optional web design and SEO add-ons. Driver app on App Store/Google Play.',
     type: 'legacy_saas',
   },
   jobber: {
@@ -161,7 +161,7 @@ export function SavingsCalculator({ showTitle = true }: { showTitle?: boolean })
               <optgroup label="Multi-Truck & Enterprise Software">
                 <option value="docket">Docket Software (Quote-Only · ~$300/mo + setup estimate)</option>
                 <option value="servicecore">ServiceCore (Quote-Only · ~$350/truck + setup estimate)</option>
-                <option value="drs">Dumpster Rental Systems - DRS ($80–$280/mo · $199.95 Core)</option>
+                <option value="drs">Dumpster Rental Systems - DRS ($80–$280/mo · $195.95 Standard)</option>
                 <option value="jobber">Jobber Grow Tier ($199/mo month-to-month)</option>
               </optgroup>
             </select>

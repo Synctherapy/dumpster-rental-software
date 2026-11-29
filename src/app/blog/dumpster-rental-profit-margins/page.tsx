@@ -13,6 +13,7 @@ import {
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 import { FAQPageSchema, ArticleSchema } from '@/components/schema-org';
 import { BlogCroInfographic } from '@/components/blog-cro-infographic';
 
@@ -142,7 +143,7 @@ export default function DumpsterRentalProfitMarginsPage() {
                 <TrendingUp size={18} className="text-[#2e7d32]" /> Gross Margin: 45% – 60%
               </h3>
               <p className="text-xs text-[#556658] leading-relaxed">
-                Direct costs per rental include landfill disposal fees (national average $55–$65/ton based on EREF data, with regional variations from $35 in the South/Midwest to $100+ in the Northeast) and diesel fuel ($35–$50). On a standard $450 rental, direct job costs average $145–$190, leaving a typical gross profit of $260–$305.
+                Direct costs per rental include landfill disposal fees (national average $55–$65/ton based on EREF data, with regional variations from $35 in the South/Midwest to $100+ in the Northeast), diesel fuel, and the driver time the haul consumes. On a standard $450 rental with 2 tons of debris, direct job costs average $175–$195, leaving a typical gross profit of $255–$275.
               </p>
             </div>
 
@@ -348,6 +349,12 @@ export default function DumpsterRentalProfitMarginsPage() {
           </div>
         </div>
       </article>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/is-dumpster-rental-profitable', text: 'Is dumpster rental profitable?' },
+        ]}
+      />
 
       <Footer />
     </main>

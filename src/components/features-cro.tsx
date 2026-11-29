@@ -160,13 +160,13 @@ export function FeaturesComparisonMatrix() {
       feature: 'Monthly Base Software Fee',
       rollos: '$0/mo Free (or $29/mo Starter)',
       whiteboard: '$0 / free',
-      legacy: '$299 – $700+ / mo',
+      legacy: 'Quote-only (priced per truck)',
     },
     {
       feature: 'Mandatory Setup / Onboarding Fee',
       rollos: '$0 (Self-serve in 3 min)',
       whiteboard: '$0',
-      legacy: '$500 – $1,500 mandatory',
+      legacy: 'Quote-only onboarding fee',
     },
     {
       feature: 'Driver Mobile Experience',
@@ -254,7 +254,7 @@ export function HaulerPersonas() {
       desc: 'Dispatch multiple drivers without shouting across the yard. Send daily routes via text message links with zero apps to install, and track container inventory in real time.',
       bullets: [
         'Visual drag-and-drop dispatch calendar',
-        'SMS manifests with GPS directions',
+        'SMS manifests with GPS directions (every plan, including Free)',
         'Photo proof of placement at drop-off',
       ],
       cta: 'Start Starter Plan ($29/mo)',
@@ -265,7 +265,7 @@ export function HaulerPersonas() {
       highlight: 'Automate Tonnage Billing & Dominate Local Search',
       desc: 'Protect profit margins by automatically billing transfer station scale slip overages to customer cards. Turn completed jobs into 5-star Google reviews on autopilot.',
       bullets: [
-        'Scale ticket snapshot OCR & billing',
+        'Scale ticket snapshot & overage billing (every plan, including Free)',
         'Automated 2-way Google review SMS',
         'White-label customer booking experience',
       ],

@@ -4,6 +4,7 @@ import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { SavingsCalculator } from '@/components/savings-calculator';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
   title: 'Dumpster Rental Software Comparisons (2026 Reviews) — Top Competitors',
@@ -151,10 +152,10 @@ export default function CompareHubPage() {
       slug: '/vs/dumpster-rental-systems',
       badge: 'Popular for Small Fleets',
       summary:
-        'DRS tiers pricing by containers ($79.99 Launch, $199.95 Core, $279.95 Premium) with optional $299 website builds. RollOS provides unlimited containers with zero fleet caps on our $0/mo Free and $29/mo Starter plans.',
+        'DRS tiers pricing by can count ($79.95 Launch, $195.95 Standard, $279.95 Pro) with optional web design and SEO add-ons. RollOS provides unlimited containers with zero fleet caps on our $0/mo Free and $29/mo Starter plans.',
       savings: 'Save $950 – $3,300 / year',
-      price: '$79.99 – $279.95/month',
-      setupFee: '$0 ($299 website build on Core/Premium)',
+      price: '$79.95 – $279.95/month',
+      setupFee: '$0 (optional web design add-ons)',
       driverApp: 'App Store & Google Play app',
       fleetCap: 'Priced by container inventory',
     },
@@ -295,14 +296,14 @@ export default function CompareHubPage() {
                 <td className="p-4 font-semibold">Base Subscription</td>
                 <td className="p-4 font-bold text-[#166534] bg-[#fff7ed]">$0 / Free (or $29/mo)</td>
                 <td className="p-4">Quote-only (annual contract)</td>
-                <td className="p-4">$79.99 – $279.95/mo</td>
+                <td className="p-4">$79.95 – $279.95/mo</td>
                 <td className="p-4">Quote-only (annual contract)</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold">Onboarding / Setup Fees</td>
                 <td className="p-4 font-bold text-[#166534] bg-[#fff7ed]">$0 Self-Serve</td>
                 <td className="p-4">By quote</td>
-                <td className="p-4">$0 ($299 website on Core/Premium)</td>
+                <td className="p-4">$0 (optional web design add-ons)</td>
                 <td className="p-4">By quote (6–12 wk onboarding)</td>
               </tr>
               <tr>
@@ -422,6 +423,12 @@ export default function CompareHubPage() {
           </div>
         </div>
       </section>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/what-is-the-best-dumpster-rental-software', text: 'What is the best dumpster rental software?' },
+        ]}
+      />
 
       <Footer />
     </main>

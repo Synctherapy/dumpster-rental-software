@@ -11,6 +11,7 @@ import {
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
   title: 'Roll-Off Dispatch Software — Visual Drag & Drop Whiteboard',
@@ -345,6 +346,12 @@ export default function DispatchBoardFeaturePage() {
           </div>
         </div>
       </section>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/what-is-the-best-dumpster-management-software', text: 'What is the best dumpster management software?' },
+        ]}
+      />
 
       <Footer />
     </main>

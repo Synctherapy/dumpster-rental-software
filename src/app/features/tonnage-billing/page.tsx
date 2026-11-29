@@ -11,9 +11,10 @@ import {
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
-  title: 'Dumpster Tonnage Billing Software — Scale Ticket Overages',
+  title: 'Roll-Off Invoicing and Tonnage Billing Software for Scale Ticket Overages',
   description:
     'Automate disposal overage calculations and scale ticket invoicing. Attach landfill scale slips to customer invoices and charge credit cards on file with 1 click.',
   alternates: {
@@ -402,6 +403,12 @@ export default function TonnageBillingFeaturePage() {
           </div>
         </div>
       </section>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/what-is-roll-off-dumpster-tracking-software', text: 'What is roll-off dumpster tracking software?' },
+        ]}
+      />
 
       <Footer />
     </main>

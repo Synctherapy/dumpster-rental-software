@@ -255,6 +255,21 @@ export default function AboutPage() {
               .
             </p>
 
+            <p className="text-sm text-[#556658] leading-relaxed mb-6">
+              If you are weighing up what to run your yard on, start with our{' '}
+              <Link href="/features" className="font-semibold text-[#ea580c] hover:underline">
+                roll-off dumpster software
+              </Link>{' '}
+              overview or the guide to{' '}
+              <Link
+                href="/blog/roll-off-fleet-software"
+                className="font-semibold text-[#ea580c] hover:underline"
+              >
+                roll-off fleet software
+              </Link>
+              .
+            </p>
+
             <div className="flex flex-wrap items-center gap-3">
               <WhatsAppButton label="Message Founder on WhatsApp" sublabel="Direct engineer line · No sales reps" />
               <SupportEmailButton label="Email support@rolloffdumpstersoftware.com" />

@@ -9,6 +9,7 @@ import {
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 import { FAQPageSchema, ArticleSchema } from '@/components/schema-org';
 import { BlogCroInfographic } from '@/components/blog-cro-infographic';
 
@@ -275,6 +276,12 @@ export default function RollOffTruckVsDumpTrailerPage() {
           </div>
         </div>
       </article>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/what-is-a-roll-off-system', text: 'What is a roll-off system?' },
+        ]}
+      />
 
       <Footer />
     </main>

@@ -165,6 +165,16 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/faq" className="text-[#cbd5cc] hover:text-white transition-colors font-semibold">
+                  Dumpster Rental Software FAQ
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog/roll-off-fleet-software" className="text-[#cbd5cc] hover:text-white transition-colors">
+                  Roll-Off Fleet Software
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog/dumpster-rental-profit-margins" className="text-[#cbd5cc] hover:text-white transition-colors">
                   Dumpster Profit Margins
                 </Link>

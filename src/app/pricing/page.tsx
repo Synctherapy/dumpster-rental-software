@@ -14,6 +14,7 @@ import {
 import { MarketingNav } from '@/components/marketing-nav';
 import { PricingMatrix } from '@/components/pricing-matrix';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 
 export const metadata = {
@@ -365,6 +366,12 @@ export default function PricingPage() {
           </div>
         </div>
       </div>
+      <RelatedQuestion
+        links={[
+          { href: '/faq/how-much-does-dumpster-rental-software-cost', text: 'How much does dumpster rental software cost?' },
+        ]}
+      />
+
       <Footer />
     </main>
   );

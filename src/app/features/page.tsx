@@ -23,6 +23,7 @@ import {
 } from '@/components/features-cro';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
   title: 'Roll-Off Dumpster Software Features — Complete Operations Suite',
@@ -241,6 +242,10 @@ export default function FeaturesHubPage() {
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
             Everything connects seamlessly from the moment a homeowner books to the final landfill scale slip.
+          </p>
+          <p className="text-xs md:text-sm font-semibold text-[#1f2d26] mt-3">
+            All four pillars are included on every plan, including the Free plan: 24/7 online booking, the
+            dispatch board, driver SMS links with no app download, and scale-ticket tonnage billing.
           </p>
         </div>
 
@@ -504,6 +509,13 @@ export default function FeaturesHubPage() {
           </div>
         </div>
       </section>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/what-is-the-best-dumpster-management-software', text: 'What is the best dumpster management software?' },
+          { href: '/blog/roll-off-fleet-software', text: 'Roll-off fleet software guide' },
+        ]}
+      />
 
       <Footer />
     </main>

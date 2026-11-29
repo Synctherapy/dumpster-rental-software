@@ -9,6 +9,7 @@ import {
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 import { FAQPageSchema, ArticleSchema } from '@/components/schema-org';
 import { BlogCroInfographic } from '@/components/blog-cro-infographic';
 
@@ -362,6 +363,12 @@ export default function HowToStartDumpsterBusinessPage() {
           </div>
         </div>
       </article>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/is-dumpster-rental-profitable', text: 'Is dumpster rental profitable?' },
+        ]}
+      />
 
       <Footer />
     </main>
