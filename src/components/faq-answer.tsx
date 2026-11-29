@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { splitIntoParagraphs } from '@/lib/prose';
 
 export interface SeeAlsoLink {
   href: string;
@@ -47,7 +48,26 @@ export function FaqAnswerPage({
           </h1>
         </div>
 
-        <p className="text-base md:text-lg text-[#374a3e] leading-relaxed">{body}</p>
+        {/*
+          The approved body is stored as one exact string; it is split into
+          short paragraphs for scannability only. splitIntoParagraphs re-joins
+          to the original text, and a test enforces that.
+        */}
+        <div className="max-w-2xl">
+          {splitIntoParagraphs(body).map((para, idx) => (
+            <div key={para.slice(0, 40)} className="pb-5">
+              <p
+                className={
+                  idx === 0
+                    ? 'text-lg md:text-xl font-semibold text-[#1f2d26] leading-relaxed'
+                    : 'text-base md:text-lg text-[#374a3e] leading-relaxed'
+                }
+              >
+                {para}
+              </p>
+            </div>
+          ))}
+        </div>
 
         <div className="mt-8 pt-6 border-t border-[#dde4d4]">
           <p className="text-sm text-[#556658]">

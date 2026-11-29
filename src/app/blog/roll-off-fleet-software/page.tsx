@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
+import { splitIntoParagraphs } from '@/lib/prose';
 
 export const metadata = {
   title: 'Roll-Off Fleet Software: What Small Haulers Actually Need',
@@ -87,11 +88,17 @@ export default function RollOffFleetSoftwarePage() {
         </div>
 
         <div className="max-w-3xl">
-          {PARAGRAPHS.map((para) => (
-            <div key={para.slice(0, 48)} className="pb-6">
-              <p className="text-base md:text-lg text-[#374a3e] leading-relaxed">{para}</p>
-            </div>
-          ))}
+          {/*
+            Spec paragraphs are kept as the approved strings and split into
+            short, scannable blocks for display only; the words are unchanged.
+          */}
+          {PARAGRAPHS.flatMap((section) =>
+            splitIntoParagraphs(section).map((para) => (
+              <div key={para.slice(0, 48)} className="pb-5">
+                <p className="text-base md:text-lg text-[#374a3e] leading-relaxed">{para}</p>
+              </div>
+            )),
+          )}
         </div>
 
         {/* Flat-price vs per-truck comparison */}
