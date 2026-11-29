@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/faq/how-much-does-dumpster-rental-software-cost',
     '/faq/what-is-the-best-dumpster-rental-software',
     '/faq/what-is-the-best-dumpster-management-software',
-    '/faq/which-software-providers-offer-digital-waste-tracking-software',
+    '/faq/what-is-roll-off-dumpster-tracking-software',
     '/faq/is-dumpster-rental-profitable',
     '/faq/what-is-a-roll-off-system',
     '/about',

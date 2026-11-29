@@ -406,7 +406,7 @@ export default function TonnageBillingFeaturePage() {
 
       <RelatedQuestion
         links={[
-          { href: '/faq/which-software-providers-offer-digital-waste-tracking-software', text: 'Which software providers offer digital waste tracking software?' },
+          { href: '/faq/what-is-roll-off-dumpster-tracking-software', text: 'What is roll-off dumpster tracking software?' },
         ]}
       />
 

@@ -160,13 +160,13 @@ export function FeaturesComparisonMatrix() {
       feature: 'Monthly Base Software Fee',
       rollos: '$0/mo Free (or $29/mo Starter)',
       whiteboard: '$0 / free',
-      legacy: '$299 – $700+ / mo',
+      legacy: 'Quote-only (priced per truck)',
     },
     {
       feature: 'Mandatory Setup / Onboarding Fee',
       rollos: '$0 (Self-serve in 3 min)',
       whiteboard: '$0',
-      legacy: '$500 – $1,500 mandatory',
+      legacy: 'Quote-only onboarding fee',
     },
     {
       feature: 'Driver Mobile Experience',

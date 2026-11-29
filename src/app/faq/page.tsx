@@ -7,7 +7,7 @@ import { Footer } from '@/components/footer';
 export const metadata = {
   title: 'Dumpster Rental Software FAQ',
   description:
-    'Answers to the questions haulers ask about dumpster rental software: what it costs, which tool is best, digital waste tracking, and the roll-off business itself.',
+    'Answers to the questions haulers ask about dumpster rental software: what it costs, which tool is best, container tracking, and the roll-off business itself.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/faq',
   },
@@ -30,8 +30,8 @@ const GROUPS = [
         href: '/faq/what-is-the-best-dumpster-management-software',
       },
       {
-        q: 'Which software providers offer digital waste tracking software?',
-        href: '/faq/which-software-providers-offer-digital-waste-tracking-software',
+        q: 'What is roll-off dumpster tracking software?',
+        href: '/faq/what-is-roll-off-dumpster-tracking-software',
       },
     ],
   },
