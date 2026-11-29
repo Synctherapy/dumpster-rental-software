@@ -16,10 +16,23 @@ plan needed an outside keyword tool. These are Ubersuggest US figures.
 | do i need dumpster rental software reddit | 0 | 4 |
 | how to switch dumpster rental software reddit | 0 | 4 |
 
-Zero here means below the tool's measurement floor, not proven absence. The
-head term in this category is only 260 a month, so the long tail sits under
-what any keyword tool can see. Difficulty of 4 means ranking would be trivial
-if anyone does search it.
+**Treat these zeros as close to meaningless.** Ubersuggest and tools like it
+derive volume largely from Google Keyword Planner, which is an advertising
+product: figures are bucketed, close variants are folded into head terms, and
+anything below an advertiser-relevant threshold reports as zero. The bias is
+not random. It runs against exactly the kind of query this strategy targets:
+long tail, question form, and suffixed with "reddit" or a year, which almost
+nobody bids on. A category whose head term is only 260 a month has a tail that
+sits entirely under what the tool can see.
+
+So a zero here means "no advertiser demand worth measuring", not "no one
+searches this". Difficulty of 4 means ranking is trivial either way, which is
+why the cost of being wrong is low.
+
+The positive readings do not inherit this problem in the same way. A keyword
+showing 390 a month with a $22.95 cost per click is a keyword advertisers are
+actively paying for, which is evidence of commercial value rather than an
+artefact. Trust the numbers above zero; discount the zeros.
 
 ## Where the volume actually is: competitor names
 
@@ -56,8 +69,14 @@ if anyone does search it.
    carries a $109 cost per click and "roll off dumpster software" $69.
    Nobody bids that on traffic that does not convert.
 
-4. **The Reddit pages cannot be judged on clicks.** Their targets measure
-   zero, so section 5 of the cornerstone spec would unpublish them at the
-   two week checkpoint no matter how well they worked. If they get built,
-   they need a different measure: whether an assistant cites RollOS when
-   asked to recommend hauler software.
+4. **Search Console settles the Reddit question, not a keyword tool.** The
+   export in this folder is measured impressions, not planner estimates, so
+   it is ground truth for anything the site already surfaces on. Once the two
+   Reddit pages exist, GSC reports whether those searches are real. That is
+   what section 5 of the spec is for, and it needs no third-party volume data
+   to work. Build first, measure in GSC, then decide about section 7.
+
+5. **The GSC-derived findings in this folder stand regardless.** The 628
+   impression dispatch cluster and the 266 impression fleet cluster are
+   counted events, not estimates. Nothing in the keyword-tool critique
+   touches them.
