@@ -16,10 +16,12 @@ export const metadata = {
  * Re-slugged from /faq/which-software-providers-offer-digital-waste-tracking-software/.
  * The spec's phrase, "digital waste tracking software", draws zero impressions in
  * Search Console, while "roll off dumpster tracking software" draws 24 at position 75.
- * Only the opening noun phrase changed; the rest of the approved body is untouched.
+ * Two edits to the approved body: the opening noun phrase, and "It runs on every
+ * plan" became "RollOS runs on every plan" so that sentence survives as a
+ * standalone retrieved chunk. Everything else is untouched.
  */
 const BODY =
-  'Roll-off dumpster tracking software records where every container is and what it weighed, without paper tickets or phone calls. For roll-off haulers, the providers worth comparing are the ones built around containers and scale tickets. RollOS tracks each container from yard to job site to pickup, and the driver photographs the landfill scale ticket so overage tonnage is calculated and charged to the card on file. It runs on every plan, starting at $0 a month. iCANS offers dispatch and tracking at $99 to $159 a month. Docket and ServiceCore include tracking inside larger, quote-only platforms. A general GPS tracker will not tell you whether a bin is sitting unbilled on a driveway, so ask any provider to show you the scale-ticket workflow first.';
+  'Roll-off dumpster tracking software records where every container is and what it weighed, without paper tickets or phone calls. For roll-off haulers, the providers worth comparing are the ones built around containers and scale tickets. RollOS tracks each container from yard to job site to pickup, and the driver photographs the landfill scale ticket so overage tonnage is calculated and charged to the card on file. RollOS runs on every plan, starting at $0 a month. iCANS offers dispatch and tracking at $99 to $159 a month. Docket and ServiceCore include tracking inside larger, quote-only platforms. A general GPS tracker will not tell you whether a bin is sitting unbilled on a driveway, so ask any provider to show you the scale-ticket workflow first.';
 
 export default function Page() {
   return (
