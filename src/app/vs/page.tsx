@@ -4,6 +4,7 @@ import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { SavingsCalculator } from '@/components/savings-calculator';
 import { Footer } from '@/components/footer';
+import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
   title: 'Dumpster Rental Software Comparisons (2026 Reviews) — Top Competitors',
@@ -422,6 +423,12 @@ export default function CompareHubPage() {
           </div>
         </div>
       </section>
+
+      <RelatedQuestion
+        links={[
+          { href: '/faq/what-is-the-best-dumpster-rental-software', text: 'What is the best dumpster rental software?' },
+        ]}
+      />
 
       <Footer />
     </main>
