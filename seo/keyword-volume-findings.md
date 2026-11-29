@@ -145,3 +145,66 @@ Two further notes:
 - **"junk removal business reddit" at 110 a month is the largest term in the
   adjacent space.** Many roll-off haulers also run junk removal, so it is a
   plausible third page, though it is a step away from the product.
+
+---
+
+# The product-specific read, Nov 29 2026
+
+Brief: keywords hyper specific to the SaaS, nothing adjacent.
+
+## Reddit and product specificity do not overlap in this market
+
+| Reddit + product term | Volume |
+|---|---|
+| dumpster rental software reddit | 0 |
+| best dumpster rental software reddit | 0 |
+| docket software reddit | 0 |
+| servicecore reddit | 0 (but Google autocompletes it) |
+| curbwaste reddit | no data |
+| hauler hub reviews reddit | autocompletes, no volume |
+
+Where Reddit carries volume in this market it is business-side: starting or
+running a hauling company. Where the product carries volume, Reddit is not
+attached to it. The one Reddit term that is both product-adjacent and real,
+"starting a dumpster rental business reddit" at 50 a month, is top of funnel
+rather than purchase intent.
+
+## Where the product-specific demand actually is
+
+Competitor-name and category searches. Someone typing these is shopping this
+exact category right now.
+
+| Keyword | Volume/mo | CPC | Difficulty | Position today |
+|---|---|---|---|---|
+| docket dumpster software | 390 | $22.95 | 21 | 27.0 |
+| dumpster rental software | 260 | $49.63 | 11 | 56.2 |
+| icans dumpster software | 140 | $20.83 | 18 | 41.0 |
+| dumpster software | 140 | $49.41 | 11 | 64.0 |
+| bin boss dumpster rental software | 90 | $34.94 | **8** | not ranking |
+| roll off dumpster software | 70 | $69.20 | 22 | 61.9 |
+| box tracker dumpster software | 70 | $49.32 | 14 | **no page exists** |
+| best dumpster rental software | 50 | **$109.09** | 20 | not ranking |
+| docket dumpster software login | 50 | $10.09 | **1** | not ranking |
+| docket dumpster software cost | 40 | $29.31 | 17 | 61.0 |
+| icans dumpster rental software | 30 | $54.56 | 12 | not ranking |
+
+Autocomplete shows the Docket cluster is deeper than the volume table alone:
+docket dumpster software reviews · docket dumpster software pricing ·
+docket dumpster software cost per month · how much does docket dumpster
+software cost · how much is docket dumpster software per month ·
+free docket dumpster software cost · docket dumpster software phone number
+
+## Recommendation
+
+Park the Reddit pages. The product-specific traffic is roughly ten times
+larger, carries cost-per-click figures between $20 and $109 that prove
+commercial value, and the pages to capture it mostly exist already at
+positions 27 to 64.
+
+Three concrete gaps:
+
+1. **Box Tracker has no page at all.** 70 a month, difficulty 14.
+2. **/vs/bin-boss does not rank for its own brand term.** 90 a month at
+   difficulty 8, the easiest real keyword in the set.
+3. **"docket dumpster software login" is difficulty 1 at 50 a month.** Those
+   searchers are current Docket customers, which makes them switchers.
