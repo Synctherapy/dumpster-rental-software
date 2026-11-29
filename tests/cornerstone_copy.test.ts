@@ -79,3 +79,47 @@ test('approved bodies contain no em or en dashes', () => {
     assert.ok(!body.includes('–'), `${page}: en dash in body`);
   }
 });
+
+// The Reddit pages may only go live once real threads are recorded. These
+// guards make an accidental publish fail the build rather than ship a page
+// that claims to report Reddit without doing so.
+
+const REDDIT_PAGE = join(
+  process.cwd(),
+  'src/app/blog/starting-a-dumpster-rental-business-reddit/page.tsx',
+);
+
+test('the Reddit page stays noindex and out of the sitemap while it is a draft', () => {
+  const src = readFileSync(REDDIT_PAGE, 'utf8');
+  const sitemap = readFileSync(join(process.cwd(), 'src/app/sitemap.ts'), 'utf8');
+  const isDraft = /^const DRAFT = true;$/m.test(src);
+  const inSitemap = sitemap.includes('starting-a-dumpster-rental-business-reddit');
+
+  if (isDraft) {
+    assert.ok(!inSitemap, 'draft Reddit page must not be in the sitemap');
+    assert.ok(src.includes('robots'), 'draft Reddit page must set robots noindex');
+    return;
+  }
+  // Published: it must no longer advertise pending sections.
+  assert.ok(
+    !src.includes('Sections awaiting thread notes'),
+    'published Reddit page still shows placeholder sections',
+  );
+  assert.ok(inSitemap, 'published Reddit page must be in the sitemap');
+});
+
+test('the Reddit page attributes nothing to Reddit without source notes', () => {
+  const src = readFileSync(REDDIT_PAGE, 'utf8');
+  const notes = readFileSync(join(process.cwd(), 'seo/reddit-notes.md'), 'utf8');
+  const hasThreadLinks = /reddit\.com\/r\//.test(notes);
+
+  if (!hasThreadLinks) {
+    // No notes yet, so no sentence may claim what Reddit users say.
+    const claims = /(redditors|on reddit,|reddit users|posters say|commenters say|the thread)/i;
+    const body = src.replace(/\/\*[\s\S]*?\*\//g, '');
+    assert.ok(
+      !claims.test(body),
+      'page attributes content to Reddit but seo/reddit-notes.md holds no thread links',
+    );
+  }
+});
