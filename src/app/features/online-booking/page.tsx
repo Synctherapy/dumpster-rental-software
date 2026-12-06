@@ -87,7 +87,7 @@ export default function OnlineBookingFeaturePage() {
           <div className="rounded-2xl overflow-hidden border border-[#e5ebd9]">
             <ClickableImage
               src="/images/screenshots/dumpster-rental-online-booking-system.png"
-              alt="Dumpster booking software checkout showing ZIP validation, container sizes, date picker and card payment"
+              alt="Dumpster booking software bookings dashboard showing active jobs, deliveries today and containers available"
               width={1440}
               height={900}
               priority
