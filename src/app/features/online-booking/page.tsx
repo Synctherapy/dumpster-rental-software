@@ -15,9 +15,9 @@ import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { Footer } from '@/components/footer';
 
 export const metadata = {
-  title: 'Dumpster Rental Online Booking Software — 24/7 Website Widget',
+  title: 'Dumpster Booking Software — 24/7 Website Widget',
   description:
-    'Capture dumpster bookings 24/7 on your website with RollOS. Real-time ZIP code verification, Stripe Connect credit card payments, inventory check, and digital waivers.',
+    'Dumpster booking software for haulers: 24/7 website checkout with ZIP verification, upfront card payment, container availability, and signed waivers.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/features/online-booking',
   },
@@ -66,10 +66,10 @@ export default function OnlineBookingFeaturePage() {
           PILLAR 01 · 24/7 DUMPSTER BOOKING ENGINE
         </div>
         <h1 className="text-3xl md:text-5xl font-extrabold text-[#20302a] leading-tight mb-4">
-          Dumpster rental online booking system that sells bins while you drive.
+          Dumpster booking software that sells bins while you drive.
         </h1>
         <p className="text-lg text-[#556658] leading-relaxed mb-8 max-w-3xl">
-          Many residential and commercial dumpster rentals are researched in the evening when your office is closed. If your website only has a phone number or a generic contact form, homeowners click away to the next hauler on Google. RollOS turns your website into a 24/7 automated order desk.
+          Many residential and commercial dumpster rentals are researched in the evening when your office is closed. If your website only has a phone number or a generic contact form, homeowners click away to the next hauler on Google. RollOS dumpster booking software turns your website into a 24/7 order desk: customers pick a size and date, sign your waiver, and pay upfront while you sleep.
         </p>
 
         {/* Primary CTA Buttons */}
@@ -86,24 +86,41 @@ export default function OnlineBookingFeaturePage() {
         <div className="bg-white p-3 md:p-5 rounded-3xl border border-[#dde4d4] shadow-md mb-12">
           <div className="rounded-2xl overflow-hidden border border-[#e5ebd9]">
             <ClickableImage
-              src="/images/screenshots/dumpster-rental-online-booking-system.png"
-              alt="RollOS dumpster rental online booking system checkout interface"
-              width={1440}
+              src="/images/screenshots/dumpster-booking-software-checkout.png"
+              alt="Dumpster booking software checkout with container sizes and rental pricing"
+              width={914}
               height={900}
               priority
               className="w-full h-auto object-cover"
-              badge="Online Booking System"
-              caption="Actual live booking widget view: ZIP validation, container sizing, calendar date selection, and upfront card payment."
+              badge="24/7 Booking Widget"
+              caption="Live demo checkout: container sizing with rental pricing."
             />
           </div>
           <div className="p-3 text-center text-xs text-[#6e8071]">
-            Actual live booking widget view: ZIP validation, container sizing, calendar date selection, and upfront card payment. (Click to inspect full resolution)
+            Live demo checkout: container sizing with rental pricing. (Click to inspect full resolution)
           </div>
+          <div className="p-3 text-center text-xs text-[#6e8071]">
+            Watch a demo booking land at 9:15 PM with the phone untouched:{' '}
+            <a href="https://www.youtube.com/shorts/YEPQFCmJdJY" target="_blank" rel="noopener noreferrer" className="font-bold text-[#ea580c] hover:underline">YouTube</a>
+            {' · '}
+            <a href="https://www.instagram.com/reel/DgaopFdPLRf/" target="_blank" rel="noopener noreferrer" className="font-bold text-[#ea580c] hover:underline">Instagram</a>
+            {' · '}
+            <a href="https://facebook.com/reel/1729865818721632/" target="_blank" rel="noopener noreferrer" className="font-bold text-[#ea580c] hover:underline">Facebook</a>
+          </div>
+        </div>
+
+        {/* On this page */}
+        <div className="flex flex-wrap items-center gap-2 p-3 bg-[#f2f6ee] border border-[#d8e2cf] rounded-xl text-xs font-semibold text-[#445548] mb-4">
+          <span className="text-[#6d826a] px-2 font-bold uppercase text-[10px] tracking-wider">On this page:</span>
+          <a href="#booking-features" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">Booking Features</a>
+          <a href="#embed" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">Embed Setup</a>
+          <a href="#waivers" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">Waivers</a>
+          <a href="#whats-next" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">After the Booking</a>
         </div>
       </section>
 
       {/* Feature Pillars Grid */}
-      <section className="max-w-5xl mx-auto px-6 py-10 border-t border-[#e2e8da]">
+      <section id="booking-features" className="max-w-5xl mx-auto px-6 py-10 border-t border-[#e2e8da]">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <div className="eyebrow text-xs font-bold text-[#577242] uppercase tracking-wider mb-2">
             CONVERT VISITORS INTO CONFIRMED ORDERS
@@ -112,7 +129,7 @@ export default function OnlineBookingFeaturePage() {
             Engineered Specifically for Roll-Off Container Rentals
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
-            Generic e-commerce tools like Shopify or WooCommerce cannot handle delivery zones, container inventory, rental day limits, and scale slip overages. RollOS was built from scratch for dumpster fleets.
+            Generic e-commerce tools like Shopify or WooCommerce cannot handle delivery zones, container inventory, rental day limits, and scale slip overages. RollOS was built from scratch for dumpster fleets. Booking management stays in one place: every booking becomes a job on your dispatch board, waiver and payment attached.
           </p>
         </div>
 
@@ -131,9 +148,9 @@ export default function OnlineBookingFeaturePage() {
             <span className="p-2.5 rounded-xl bg-[#eef3e6] text-[#2d4034] inline-block">
               <Calendar size={22} />
             </span>
-            <h3 className="text-lg font-bold text-[#1f2d26]">Real-Time Fleet Availability</h3>
+            <h3 className="text-lg font-bold text-[#1f2d26]">Fleet Availability</h3>
             <p className="text-xs text-[#556658] leading-relaxed">
-              Never worry about double-booking. The widget knows how many 10, 20, 30, or 40-yard dumpsters are sitting in your yard versus out on jobs. If a size is fully booked for a date, the calendar blocks it automatically.
+              Never worry about double-booking. The widget knows how many 10, 20, 30, or 40-yard cans are sitting in your yard versus out on jobs. If a size is fully booked for a date, the calendar blocks it automatically.
             </p>
           </div>
 
@@ -150,7 +167,7 @@ export default function OnlineBookingFeaturePage() {
       </section>
 
       {/* Embed & Technical Setup Section */}
-      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
+      <section id="embed" className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
           <div className="space-y-5">
             <div className="eyebrow text-xs font-bold text-[#577242] uppercase tracking-wider">
@@ -160,7 +177,7 @@ export default function OnlineBookingFeaturePage() {
               Embed on any website in under 60 seconds.
             </h2>
             <p className="text-xs md:text-sm text-[#556658] leading-relaxed">
-              You do not need to hire a developer or rebuild your existing website. RollOS gives you a dedicated direct booking link (perfect for Google Business Profile, Facebook, and Instagram) plus a 1-line copy-paste embed code.
+              You do not need to hire a developer or rebuild your existing website. RollOS gives you a dedicated direct booking link (perfect for your Google listing, Facebook, and Instagram) plus a 1-line copy-paste embed code.
             </p>
 
             <div className="space-y-3 text-xs text-[#415346]">
@@ -210,8 +227,23 @@ export default function OnlineBookingFeaturePage() {
         </div>
       </section>
 
+      {/* Mid-page CTA */}
+      <section className="max-w-5xl mx-auto px-6 py-8">
+        <div className="p-6 bg-[#eef3e6] border border-[#d2dec3] rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-sm font-bold text-[#1f2d26]">See the booking widget take a demo order.</p>
+          <div className="flex items-center gap-4">
+            <Link href="/book/greenline" className="btn btn-secondary text-xs py-3 px-5 font-bold">
+              Test Live Checkout Demo
+            </Link>
+            <Link href="/signup" className="btn btn-orange text-xs py-3 px-5 font-bold">
+              Start Free Demo
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Built-in Legal Protection Section */}
-      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
+      <section id="waivers" className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
         <div className="p-8 bg-[#f7f9f4] border border-[#dce3d4] rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2">
             <span className="text-xs font-bold text-[#166534] uppercase tracking-wider flex items-center gap-1.5">
@@ -234,7 +266,7 @@ export default function OnlineBookingFeaturePage() {
       </section>
 
       {/* Connected Pillars / Internal Linking */}
-      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
+      <section id="whats-next" className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
         <div className="text-center max-w-xl mx-auto mb-8">
           <h3 className="text-xl font-bold text-[#1f2d26]">Where Does The Order Go Next?</h3>
           <p className="text-xs text-[#556658]">
@@ -312,7 +344,7 @@ export default function OnlineBookingFeaturePage() {
           </span>
           <div className="flex items-center gap-4">
             <Link href="/" className="font-bold text-[#1f2d26] hover:text-[#ea580c] underline">
-              Return to RollOS Dumpster Rental Software Homepage →
+              Return to RollOS Homepage →
             </Link>
             <Link href="/features" className="font-bold text-[#ea580c] hover:underline">
               All Features Hub →
