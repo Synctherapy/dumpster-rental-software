@@ -16,11 +16,12 @@ import { PricingMatrix } from '@/components/pricing-matrix';
 import { Footer } from '@/components/footer';
 import { RelatedQuestion } from '@/components/related-question';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
+import { ClickableImage } from '@/components/ui/clickable-image';
 
 export const metadata = {
-  title: 'Dumpster Rental Software Pricing & Costs — Free, $29 & $99 Plans',
+  title: 'Dumpster Rental Software Cost — Free, $29 & $99 Plans',
   description:
-    'Transparent dumpster rental software pricing. Start free at $0/month to get bookings while you sleep, $29/mo Starter for contractor rates, or $99/mo Growth Fleet for Missed-Call SMS Auto-Textback and VIP Contractor Net-30 Portal, plus a $10/mo Winter Yard Hold for seasonal haulers.',
+    'Dumpster rental software cost, itemized: $0/mo Free plan, $29/mo Starter, $99/mo Growth Fleet, plus a $10/mo Winter Yard Hold. No setup charges, no contracts.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/pricing',
   },
@@ -43,15 +44,65 @@ export default function PricingPage() {
           SIMPLE, TRANSPARENT HAULER PRICING
         </div>
         <h1 className="text-3xl md:text-5xl font-extrabold text-[#20302a] mb-4">
-          Dumpster rental software pricing that puts money in your pocket.
+          Dumpster rental software cost that puts money in your pocket.
         </h1>
         <p className="text-lg text-[#556658] leading-relaxed mb-6 max-w-3xl">
-          Get client bookings while you sleep with our free online booking software. No more phone tag,
+          Dumpster rental software cost should be the smallest line in your rental business, not the biggest. Get client bookings while you sleep with our free online booking software. No more phone tag,
           no lost jobs while driving, and zero bloated software bills. Start 100% free with no credit card required.
         </p>
 
         {/* Feature & Plan Comparison Table */}
         <PricingMatrix />
+
+        {/* What the cost includes */}
+        <div className="mt-12">
+          <h2 className="text-xl md:text-2xl font-bold text-[#1f2d26] mb-3">
+            What the cost includes at each plan
+          </h2>
+          <p className="text-sm text-[#556658] leading-relaxed mb-4">
+            Every plan covers the core rental management features: online booking, a visual dispatch board, driver SMS route links, and payment tracking through your own Stripe account. Starter adds manual phone-order management and contractor rate tiers for repeat rental businesses. Growth adds missed-call textback and Net-30 contractor management, so rental businesses stop losing after-hours jobs to voicemail. Account management and customer management stay attached to every rental record.
+          </p>
+          <p className="text-sm text-[#556658] leading-relaxed mb-6">
+            Put the cost against one rental: a single $450 haul typically nets 15–25% after tipping, fuel, and labor. One recovered rental covers a month of Starter several times over, and job tracking plus scale-ticket billing keep the rental margin you already earned. Compare the full feature list on the{' '}
+            <Link href="/features/online-booking" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">
+              online booking features page
+            </Link>{' '}
+            or run your own numbers in the{' '}
+            <Link href="/tools/savings-calculator" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">
+              savings calculator
+            </Link>
+            .
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+              <ClickableImage
+                src="/images/screenshots/dumpster-rental-invoicing-payments.png"
+                alt="Dumpster rental software cost payments ledger showing deposits and balances"
+                width={1280}
+                height={800}
+                badge="Payments"
+                caption="Demo payments ledger: what each rental actually collected."
+                className="w-full h-auto object-cover"
+              />
+            </div>
+            <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+              <ClickableImage
+                src="/images/screenshots/dumpster-rental-invoicing-bookings.png"
+                alt="Bookings list showing rental jobs, dates and statuses included in every plan"
+                width={1280}
+                height={800}
+                badge="Bookings"
+                caption="Demo bookings list: the rental jobs behind the plan cost."
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+          <div className="text-center">
+            <Link href="/signup" className="btn btn-orange">
+              Start Free Demo <ArrowRight size={14} />
+            </Link>
+          </div>
+        </div>
 
         {/* Real Hard Cost Comparison Table */}
         <div className="mt-12 p-6 md:p-8 bg-white border border-[#dde4d4] rounded-2xl shadow-sm">
@@ -106,7 +157,7 @@ export default function PricingPage() {
                   <td className="font-mono font-bold">$29 / mo</td>
                   <td className="font-bold">$0 (Instant self-serve)</td>
                   <td className="font-bold font-mono text-[#166534]">$348 / yr ($4,600+ first-year saved)</td>
-                  <td>Contractor accounts add-on & $0 fees on offline orders</td>
+                  <td>Contractor accounts add-on & $0 charges on offline orders</td>
                 </tr>
                 <tr className="bg-[#f8faf6]">
                   <td className="font-bold text-[#065f46]">RollOS Growth Fleet ($99 / mo)</td>
@@ -117,6 +168,11 @@ export default function PricingPage() {
                 </tr>
               </tbody>
             </table>
+          </div>
+          <div className="text-center mt-6">
+            <Link href="/signup" className="btn btn-orange">
+              Start Free Demo <ArrowRight size={14} />
+            </Link>
           </div>
         </div>
 
@@ -250,7 +306,7 @@ export default function PricingPage() {
               <div className="flex items-center justify-between gap-1 mb-2">
                 <h4 className="text-sm font-bold text-[#1f2d26] flex items-center gap-1.5">
                   <CheckCircle2 size={18} className="text-[#ea580c] shrink-0" />
-                  Manual &amp; Phone Orders: $0 Fees
+                  Manual &amp; Phone Orders: $0 Charges
                 </h4>
                 <span className="text-[10px] font-bold uppercase tracking-wider bg-[#eef3e6] text-[#4a6331] px-2 py-0.5 rounded-full border border-[#d2dec3]">
                   Starter $29/mo
@@ -273,7 +329,7 @@ export default function PricingPage() {
             <div>
               <h4 className="text-sm font-bold text-[#1f2d26] mb-2 flex items-center gap-1.5">
                 <CreditCard size={18} className="text-[#ea580c] shrink-0" />
-                Stripe Direct Payouts: $0 Monthly Fees
+                Stripe Direct Payouts: $0 Monthly Charges
               </h4>
               <p className="text-xs text-[#475569] leading-relaxed mb-3">
                 Connect your business checking account in under 3 minutes. Standard card processing (2.9% + 30¢) is deducted automatically at payment time. Payouts deposit automatically to your business checking account on a 2-day rolling schedule, with optional instant payouts available. RollOS never holds your cash.
@@ -299,7 +355,7 @@ export default function PricingPage() {
               </p>
             </div>
             <div className="text-[11px] font-semibold text-[#166534]">
-              ✓ Automatic overage math at your custom rate
+              ✓ Automatic overweight math at your custom rate
             </div>
           </div>
         </div>
@@ -340,7 +396,7 @@ export default function PricingPage() {
           <p>
             RollOS is designed for clean, high-speed operations. We do not require long-term contracts, setup fees, or proprietary hardware.
             Drivers never have to download an app from the App Store—they use secure, 1-tap SMS web links. Landfill scale ticket weights are entered
-            directly against the job, and navigation opens in the driver’s preferred map app. Stripe credit card processing fees are standard and separate.
+            directly against the job, and navigation opens in the driver’s preferred map app. Stripe credit card processing charges are standard and separate.
             You own 100% of your data and can export all records to CSV at any time.
           </p>
         </div>
