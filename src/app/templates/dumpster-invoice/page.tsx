@@ -81,7 +81,7 @@ export default function InvoiceTemplatePage() {
           </div>
 
           <div className="p-4 mb-6 bg-[#fffbeb] border border-[#fef3c7] rounded-xl text-xs text-[#92400e] leading-relaxed">
-            <strong>Dispute Documentation Best Practice:</strong> Payment issuers decide disputes based on objective evidence. Always attach certified transfer station scale slips, timestamped delivery/pickup photos, and electronically agreed customer agreements to maximize your win rate on contested overages.
+            <strong>Dispute Documentation Best Practice:</strong> Issuers decide disputes based on objective evidence. Always attach certified transfer station scale slips, timestamped delivery/pickup photos, and electronically accepted customer agreements to maximize your win rate on contested overages.
           </div>
 
           <div className="flex flex-wrap items-center gap-4 mb-8">
@@ -174,7 +174,10 @@ export default function InvoiceTemplatePage() {
           <section id="overage-math" className="py-10 border-t border-[#e2e8da]">
             <h2 className="text-2xl font-extrabold text-[#1f2d26] mb-4">The overage math, line by line</h2>
             <p className="text-sm text-[#556658] leading-relaxed mb-4">
-              Work a real example. A 20-yard rental at $450 typically carries $110–$130 in tipping fees plus roughly $65 in fuel and labor — $175–$195 in direct costs against $255–$275 gross, landing at the 15–25% net margins most one-truck operations actually keep. Your invoice should show the same transparency to the customer: included tons first, then the overage tons multiplied by your published per-ton rate, with the scale slip doing the arguing for you.
+              Start with the line your customer actually disputes: the overage. Included tonnage: 2.0 tons. Certified scale net: 3.4 tons. Overage billed: 1.4 tons at your published per-ton rate. Show all three numbers on the invoice, attach the scale slip, and the math argues itself — the customer is disputing a certified scale, not your arithmetic.
+            </p>
+            <p className="text-sm text-[#556658] leading-relaxed mb-4">
+              For cost context, a standard $450 rental typically carries $110–$130 in tipping fees plus roughly $65 in fuel and labor — $175–$195 in direct costs against $255–$275 gross, landing at the 15–25% net margins most one-truck operations actually keep. That context never goes on the customer invoice; it is why the overage line has to be exact.
             </p>
             <p className="text-sm text-[#556658] leading-relaxed mb-6">
               Keep the pricing math identical everywhere: the rate on your booking page, the rate in the agreed terms, and the rate on the invoice. When those three numbers match and the scale ticket is attached, overage disputes collapse — the customer is arguing with a certified scale, not with you. RollOS automates this in its <Link href="/features/tonnage-billing" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">dumpster tonnage billing software</Link>, charging the payment method on file from the entered scale weights.
