@@ -26,9 +26,9 @@ import { Footer } from '@/components/footer';
 import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
-  title: 'Roll-Off Dumpster Software Features — Complete Operations Suite',
+  title: 'Roll Off Fleet Software for Dumpster Haulers',
   description:
-    'Explore the complete RollOS feature suite: 24/7 online booking, visual drag-and-drop dispatch, 1-tap SMS driver routes with zero app downloads, automated scale ticket overage billing, and real-time inventory.',
+    'Roll off fleet software for dumpster haulers: 24/7 booking, drag-and-drop dispatch, SMS driver routes with no app download, and scale ticket overage billing.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/features',
   },
@@ -67,6 +67,7 @@ export default function FeaturesHubPage() {
       icon: Globe,
       badge: 'Capture After-Hours Revenue',
       image: '/images/screenshots/dumpster-rental-online-booking-system.png',
+      imageAlt: 'Bookings list showing each dumpster order with its size, delivery and pickup dates, driver and status',
       headline: 'Book dumpsters and collect upfront card payments while you sleep',
       description:
         'Many homeowners and contractors shop for dumpsters in the evening when your office is closed. RollOS embeds seamlessly on your existing website or social page, validates delivery ZIP codes, checks container inventory, collects upfront deposits, and binds your rental agreement automatically.',
@@ -85,6 +86,7 @@ export default function FeaturesHubPage() {
       icon: Truck,
       badge: 'Zero Whiteboard Confusion',
       image: '/images/screenshots/roll-off-dumpster-dispatch-board-software.png',
+      imageAlt: 'Dispatch board with dumpster jobs sorted into Booked, Dispatched, On site, Picked up and Completed columns',
       headline: 'Schedule drop-offs, swaps, and pickups in seconds with live inventory',
       description:
         'Replace messy dry-erase boards and scattered spreadsheets with a fast, intuitive dispatch calendar. Drag orders into driver schedules, view container statuses (Delivered, In Transit, In Yard, Swapped, Overdue for Pickup), and prevent double-booking with live inventory tracking.',
@@ -103,6 +105,7 @@ export default function FeaturesHubPage() {
       icon: Smartphone,
       badge: 'Zero App Installs Required',
       image: '/images/screenshots/mobile-driver-sms-delivery-proof-app.png',
+      imageAlt: 'Drivers screen with buttons to open, copy or text each driver a secure route link',
       headline: 'Send daily manifests to drivers via text message—no app store downloads',
       description:
         'Drivers hate downloading bulky enterprise apps from the App Store and remembering complicated passwords. RollOS texts your driver a secure 1-tap mobile web link each morning. They open turn-by-turn navigation in Google or Apple Maps, view gate codes, upload delivery photo proof, and mark jobs done in seconds.',
@@ -121,6 +124,7 @@ export default function FeaturesHubPage() {
       icon: Scale,
       badge: 'Zero Manual Overage Math',
       image: '/images/screenshots/dumpster-fleet-inventory-management-software.png',
+      imageAlt: 'Roll off fleet software containers screen listing each dumpster with its size, availability and current job',
       headline: 'Automatically calculate disposal overages and charge the card on file',
       description:
         'Stop eating landfill disposal overweight charges. When your driver uploads a photo of the transfer station scale slip, RollOS automatically calculates net weight minus your included allowance, computes the exact overage fee, attaches the scale ticket photo to the digital invoice, and charges the customer’s card on file.',
@@ -156,13 +160,13 @@ export default function FeaturesHubPage() {
       {/* Hero Section */}
       <section className="max-w-5xl mx-auto px-6 pt-6 pb-8">
         <div className="eyebrow" style={{ color: '#82956d', marginBottom: 12 }}>
-          ROLLOS SOFTWARE PLATFORM · COMPLETE ROLL-OFF SUITE
+          ROLLOS SOFTWARE PLATFORM · COMPLETE OPERATIONS SUITE
         </div>
         <h1 className="text-3xl md:text-5xl font-extrabold text-[#20302a] leading-tight mb-4">
-          Every tool you need to run, dispatch, and scale your dumpster fleet.
+          Roll off fleet software to run, dispatch, and scale your dumpster business.
         </h1>
         <p className="text-lg text-[#556658] leading-relaxed mb-6 max-w-3xl">
-          Most waste software is clunky, overpriced, and built for massive septic pumpers. <Link href="/" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">RollOS dumpster rental software</Link> is built from the ground up for independent roll-off operations: fast to set up, dirt simple for drivers, and engineered to capture 24/7 bookings, automate dispatch, and collect tonnage fees.
+          Most waste software is clunky, overpriced, and built for massive septic pumpers. <Link href="/" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">RollOS dumpster rental software</Link> is roll off fleet software built from the ground up for independent haulers: one system to capture 24/7 bookings, dispatch jobs, and collect tonnage fees, fast to set up and dirt simple for drivers.
         </p>
 
         {/* Dual Primary & Secondary CTAs */}
@@ -246,6 +250,7 @@ export default function FeaturesHubPage() {
           <p className="text-xs md:text-sm font-semibold text-[#1f2d26] mt-3">
             All four pillars are included on every plan, including the Free plan: 24/7 online booking, the
             dispatch board, driver SMS links with no app download, and scale-ticket tonnage billing.
+            Container fleet management sits underneath all four: every can shows as available, on site, or in maintenance, so you can see which dumpsters are free before you assign a job.
           </p>
         </div>
 
@@ -307,7 +312,7 @@ export default function FeaturesHubPage() {
                 <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md hover:shadow-lg transition-all hover:border-[#ea580c]">
                   <ClickableImage
                     src={pillar.image}
-                    alt={`${pillar.title} roll-off software interface preview`}
+                    alt={pillar.imageAlt}
                     width={1200}
                     height={750}
                     badge={pillar.title}
@@ -381,7 +386,7 @@ export default function FeaturesHubPage() {
             BUILT FOR YOUR FLEET SIZE
           </div>
           <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26]">
-            Whether You Run 1 Truck or 10, RollOS Scales With You
+            Whether Your Fleet Is 1 Truck or 10, RollOS Scales With You
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
             Choose the workflow that fits your daily operation today, and scale seamlessly as you buy more cans.
@@ -401,7 +406,7 @@ export default function FeaturesHubPage() {
             From Customer Order to Scale Ticket Payment in 4 Steps
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
-            See how RollOS automates the entire lifecycle of a roll-off dumpster job.
+            See how RollOS automates the entire lifecycle of a dumpster job.
           </p>
         </div>
 
@@ -410,7 +415,7 @@ export default function FeaturesHubPage() {
             <div className="text-3xl font-black text-[#d3ded0] mb-2">01</div>
             <h3 className="text-base font-bold text-[#1f2d26] mb-2">Customer Self-Books</h3>
             <p className="text-xs text-[#556658] leading-relaxed">
-              Customer chooses 10, 20, 30, or 40-yd can, selects drop-off date, signs waiver, and pays credit card deposit online.
+              Customer chooses 10, 20, 30, or 40-yd can, selects drop-off date, signs waiver, and pays the credit card deposit at checkout.
             </p>
           </div>
 
@@ -496,7 +501,7 @@ export default function FeaturesHubPage() {
             Ready to test all 4 pillars in your dumpster business?
           </h3>
           <p className="text-sm text-[#556658] max-w-xl mx-auto mb-6 leading-relaxed">
-            Create your account in under 3 minutes. Test the online booking widget and dispatch board with your actual cans—no credit card required.
+            Create your account in under 3 minutes. Test the booking widget and dispatch board with your actual cans—no credit card required.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/signup" className="btn btn-orange font-bold flex items-center gap-2">
