@@ -230,7 +230,7 @@ export default function OnlineBookingFeaturePage() {
       {/* Mid-page CTA */}
       <section className="max-w-5xl mx-auto px-6 py-8">
         <div className="p-6 bg-[#eef3e6] border border-[#d2dec3] rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm font-bold text-[#1f2d26]">See the booking widget take a real order.</p>
+          <p className="text-sm font-bold text-[#1f2d26]">See the booking widget take a demo order.</p>
           <div className="flex items-center gap-4">
             <Link href="/book/greenline" className="btn btn-secondary text-xs py-3 px-5 font-bold">
               Test Live Checkout Demo
