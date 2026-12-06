@@ -16,7 +16,7 @@ import { RelatedQuestion } from '@/components/related-question';
 export const metadata = {
   title: 'Roll Off Dispatch Software for Dumpster Haulers',
   description:
-    'Manage roll-off containers, drivers, swaps, and pickups with an intuitive drag-and-drop dispatch board. Track container locations, eliminate whiteboards, and prevent double-booking.',
+    'Roll off dispatch software with drag-and-drop scheduling. Track every container, replace the whiteboard, and prevent double-booking.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/features/dispatch-board',
   },
@@ -96,7 +96,7 @@ export default function DispatchBoardFeaturePage() {
           Roll off dispatch software that replaces the dry-erase whiteboard.
         </h1>
         <p className="text-lg text-[#556658] leading-relaxed mb-8 max-w-3xl">
-          Tired of text message chains, lost post-it notes, and wondering which driver has can #14? RollOS gives you a clean visual dispatch board where you can see every container, reorder driver jobs with drag-and-drop ease, and dispatch runs in seconds.
+          Stop juggling text message chains, lost post-it notes, and guessing which driver has can #14: RollOS is roll off dispatch software that gives you a clean visual dispatch board where you can see every container, reorder driver jobs with drag-and-drop ease, and dispatch runs in seconds.
         </p>
 
         {/* Primary CTA Buttons */}
@@ -139,7 +139,7 @@ export default function DispatchBoardFeaturePage() {
             Know Exactly Where Every Can Is in Real Time
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
-            Every roll-off container is tracked by size, serial number, and live status so your team never loses equipment.
+            Every container is tracked by size, serial number, and live status so your team never loses equipment.
           </p>
         </div>
 
@@ -274,6 +274,40 @@ export default function DispatchBoardFeaturePage() {
               <strong>Enter tonnage and close the invoice.</strong> Enter the actual tonnage from the pickup, and close the invoice so billing is finished on the same job.
             </li>
           </ol>
+
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
+            <ClickableImage
+              src="/images/screenshots/dumpster-rental-online-booking-system.png"
+              alt="Dumpster rental online booking system feeding jobs into roll off dispatch software"
+              width={1440}
+              height={900}
+              className="w-full h-auto object-cover"
+              badge="Online Booking"
+              caption="Online booking: choose a dumpster size and dates, and the job lands on the board ready to assign."
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
+            <ClickableImage
+              src="/images/screenshots/mobile-driver-sms-delivery-proof-app.png"
+              alt="Drivers page with secure route links and SMS route link buttons for each driver"
+              width={1440}
+              height={900}
+              className="w-full h-auto object-cover"
+              badge="Driver Route Links"
+              caption="Drivers page: copy a secure route link or send it by SMS to each driver, with no download required."
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
+            <ClickableImage
+              src="/images/screenshots/dumpster-rental-tonnage-invoice-scale-ticket.png"
+              alt="Dumpster rental tonnage invoice with actual tons from the scale ticket"
+              width={1440}
+              height={900}
+              className="w-full h-auto object-cover"
+              badge="Tonnage Invoice"
+              caption="Tonnage invoice: enter the actual tons after pickup and close the invoice on the same job."
+            />
+          </div>
         </div>
       </section>
 
@@ -306,6 +340,17 @@ export default function DispatchBoardFeaturePage() {
               <strong>A payment ledger.</strong> The payments view lists recorded payments and exports them to CSV.
             </li>
           </ul>
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
+            <ClickableImage
+              src="/images/screenshots/dumpster-fleet-inventory-management-software.png"
+              alt="Dumpster fleet inventory management software showing container availability by size"
+              width={1440}
+              height={900}
+              className="w-full h-auto object-cover"
+              badge="Fleet Inventory"
+              caption="Inventory view: check which container sizes are available and which are out on jobs."
+            />
+          </div>
           <p className="text-sm text-[#556658] leading-relaxed">
             Want the wider picture? Our guide to{' '}
             <Link href="/blog/roll-off-fleet-software" className="font-semibold text-[#ea580c] hover:underline">
