@@ -17,7 +17,7 @@ import { Footer } from '@/components/footer';
 export const metadata = {
   title: 'Dumpster Booking Software — 24/7 Website Widget',
   description:
-    'Dumpster booking software for roll-off haulers: 24/7 website checkout with ZIP verification, upfront card payment, live container availability, and signed waivers.',
+    'Dumpster booking software for haulers: 24/7 website checkout with ZIP verification, upfront card payment, container availability, and signed waivers.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/features/online-booking',
   },
@@ -86,26 +86,26 @@ export default function OnlineBookingFeaturePage() {
         <div className="bg-white p-3 md:p-5 rounded-3xl border border-[#dde4d4] shadow-md mb-12">
           <div className="rounded-2xl overflow-hidden border border-[#e5ebd9]">
             <ClickableImage
-              src="/images/screenshots/dumpster-rental-online-booking-system.png"
-              alt="Dumpster booking software bookings dashboard showing active jobs, deliveries today and containers available"
+              src="/images/screenshots/dumpster-booking-software-checkout.png"
+              alt="Dumpster booking software checkout with container sizes, delivery pricing and order summary"
               width={1440}
               height={900}
               priority
               className="w-full h-auto object-cover"
-              badge="Online Booking System"
-              caption="Actual live booking widget view: ZIP validation, container sizing, calendar date selection, and upfront card payment."
+              badge="24/7 Booking Widget"
+              caption="Live demo checkout: container sizing with delivery pricing and order summary."
             />
           </div>
           <div className="p-3 text-center text-xs text-[#6e8071]">
-            Actual live booking widget view: ZIP validation, container sizing, calendar date selection, and upfront card payment. (Click to inspect full resolution)
+            Live demo checkout: container sizing with delivery pricing and order summary. (Click to inspect full resolution)
           </div>
           <div className="p-3 text-center text-xs text-[#6e8071]">
-            Watch a booking land at 9:15 PM with the phone untouched:{' '}
-            <a href="https://www.youtube.com/shorts/YEPQFCmJdJY" className="font-bold text-[#ea580c] hover:underline">YouTube</a>
+            Watch a demo booking land at 9:15 PM with the phone untouched:{' '}
+            <a href="https://www.youtube.com/shorts/YEPQFCmJdJY" target="_blank" rel="noopener noreferrer" className="font-bold text-[#ea580c] hover:underline">YouTube</a>
             {' · '}
-            <a href="https://www.instagram.com/reel/DgaopFdPLRf/" className="font-bold text-[#ea580c] hover:underline">Instagram</a>
+            <a href="https://www.instagram.com/reel/DgaopFdPLRf/" target="_blank" rel="noopener noreferrer" className="font-bold text-[#ea580c] hover:underline">Instagram</a>
             {' · '}
-            <a href="https://facebook.com/reel/1729865818721632/" className="font-bold text-[#ea580c] hover:underline">Facebook</a>
+            <a href="https://facebook.com/reel/1729865818721632/" target="_blank" rel="noopener noreferrer" className="font-bold text-[#ea580c] hover:underline">Facebook</a>
           </div>
         </div>
 
@@ -148,9 +148,9 @@ export default function OnlineBookingFeaturePage() {
             <span className="p-2.5 rounded-xl bg-[#eef3e6] text-[#2d4034] inline-block">
               <Calendar size={22} />
             </span>
-            <h3 className="text-lg font-bold text-[#1f2d26]">Live Fleet Availability</h3>
+            <h3 className="text-lg font-bold text-[#1f2d26]">Fleet Availability</h3>
             <p className="text-xs text-[#556658] leading-relaxed">
-              Never worry about double-booking. The widget knows how many 10, 20, 30, or 40-yard dumpsters are sitting in your yard versus out on jobs. If a size is fully booked for a date, the calendar blocks it automatically.
+              Never worry about double-booking. The widget knows how many 10, 20, 30, or 40-yard cans are sitting in your yard versus out on jobs. If a size is fully booked for a date, the calendar blocks it automatically.
             </p>
           </div>
 
