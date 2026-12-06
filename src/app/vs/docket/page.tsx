@@ -4,12 +4,13 @@ import { MarketingNav } from '@/components/marketing-nav';
 import { SemanticBreadcrumb } from '@/components/semantic-breadcrumb';
 import { SavingsCalculator } from '@/components/savings-calculator';
 import { VsVisualComparison } from '@/components/vs-visual-comparison';
+import { ClickableImage } from '@/components/ui/clickable-image';
 import { Footer } from '@/components/footer';
 
 export const metadata = {
-  title: 'Docket Dumpster Software Reviews & Pricing: Best 2026 Alternative',
+  title: 'Docket Software Alternatives — RollOS vs Docket Compared (2026)',
   description:
-    'Comprehensive comparison of RollOS vs Docket dumpster software. Compare hidden pricing vs $0/mo Free / $29 Starter, driver SMS links vs App Store apps, and online booking.',
+    'Docket software alternatives compared: RollOS vs Docket on pricing ($0/mo Free vs quote-only), driver SMS links vs App Store apps, and online booking.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/vs/docket',
   },
@@ -19,9 +20,9 @@ export default function DocketComparisonPage() {
   const schemaOrg = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'RollOS vs Docket Dumpster Rental Software Review & Comparison',
+    name: 'Docket Software Alternatives — RollOS vs Docket Compared',
     description:
-      'In-depth operational and financial comparison between RollOS and Docket for roll off dumpster rental haulers.',
+      'Operational and financial comparison of Docket software alternatives for roll-off dumpster rental haulers, RollOS vs Docket.',
     url: 'https://rolloffdumpstersoftware.com/vs/docket',
   };
 
@@ -47,11 +48,11 @@ export default function DocketComparisonPage() {
           IN-DEPTH SOFTWARE REVIEW & COMPARISON · 2026 EDITION
         </div>
         <h1 className="text-3xl md:text-5xl font-extrabold text-[#20302a] leading-tight mb-6">
-          RollOS vs. Docket: Which roll off dumpster software is right for your hauling business?
+          Docket software alternatives: RollOS vs Docket for roll-off haulers.
         </h1>
 
         <p className="text-lg text-[#556658] leading-relaxed mb-8 max-w-3xl">
-          Choosing between <strong>RollOS</strong> and <strong>Docket</strong> comes down to operational velocity and cost.
+          Haulers evaluating Docket software alternatives usually land on the same two finalists: Docket itself, and RollOS. Choosing between <strong>RollOS</strong> and <strong>Docket</strong> comes down to operational velocity and cost.
           If you are shopping for modern{' '}
           <Link
             href="/"
@@ -60,7 +61,7 @@ export default function DocketComparisonPage() {
             dumpster rental software
           </Link>
           , Docket and RollOS take two fundamentally different approaches. Docket is a full-featured waste management platform (acquired by ServiceCore in May 2023) that serves haulers with quote-only pricing per truck under annual contracts, requiring sales demos and having drivers download mobile apps from the App Store.
-          RollOS is a high-speed, booking-first tool where setup takes 3 minutes, drivers use instant SMS links, and you keep 100% of your rental money.
+          RollOS is a booking-first tool where setup takes 3 minutes, drivers use SMS links, and you keep 100% of your rental money.
         </p>
 
         {/* Executive Summary Cards */}
@@ -106,7 +107,7 @@ export default function DocketComparisonPage() {
                 <X size={16} className="text-[#dc2626] flex-shrink-0" /> Quote-only pricing per truck with annual contracts
               </li>
               <li className="flex items-center gap-2">
-                <X size={16} className="text-[#dc2626] flex-shrink-0" /> Hauler absorbs 100% of software overhead
+                <X size={16} className="text-[#dc2626] flex-shrink-0" /> Hauler absorbs 100% of platform overhead
               </li>
               <li className="flex items-center gap-2">
                 <X size={16} className="text-[#dc2626] flex-shrink-0" /> Mandatory App Store / Play Store driver downloads
@@ -126,7 +127,7 @@ export default function DocketComparisonPage() {
           competitorScreenshotAlt="Docket dumpster rental software website homepage and dispatch software preview"
           competitorBulletPoints={[
             "Quote-only pricing per truck with annual contracts",
-            "Hauler absorbs 100% of software overhead with no free tier",
+            "Hauler absorbs 100% of platform overhead with no free tier",
             "Mandatory App Store & Google Play driver app downloads",
             "Card processing: 2.8%–3.0% + 30¢ depending on plan (Pro is 2.8%)",
           ]}
@@ -140,11 +141,11 @@ export default function DocketComparisonPage() {
             "Automated landfill scale ticket overage billing",
           ]}
           infographicSrc="/images/infographics/rollos-vs-docket-scale-ticket-tonnage-billing.jpg"
-          infographicAlt="Automated landfill scale ticket and tonnage billing engine workflow comparison: manual paperwork vs RollOS instant automation"
+          infographicAlt="Automated landfill scale ticket and tonnage billing workflow: manual paperwork vs RollOS automated billing"
           infographicBadge="TONNAGE BILLING & DISPATCH WORKFLOW BREAKDOWN"
           infographicTitle="Automated Landfill Scale Ticket & Tonnage Billing Engine"
           infographicDescription="Stop chasing lost tonnage fees and late checks. Drivers capture scale tickets in seconds, and RollOS calculates the overage and bills the customer's card on file with zero manual invoicing."
-          infographicCaption="Figure 1: Comparison of landfill scale ticket reconciliation workflows. Manual invoicing and expensive legacy subscriptions cause missed fees and delayed payments, while RollOS provides instant scale ticket capture, automatic overage calculation, and direct customer billing."
+          infographicCaption="Figure 1: Landfill scale ticket reconciliation workflows. Manual invoicing and expensive legacy subscriptions cause missed charges and delayed payments, while RollOS provides scale ticket photo capture, automatic overage calculation, and direct customer billing."
           infographicCtaHeadline="Ready to stop leaking money on landfill overweight fees?"
         />
 
@@ -206,7 +207,7 @@ export default function DocketComparisonPage() {
                 <tr>
                   <td className="font-semibold">Driveway Photo Proof</td>
                   <td className="highlight-col font-semibold">
-                    Instant photo capture attached to job
+                    Photo capture attached to job
                   </td>
                   <td>Available inside mobile app</td>
                 </tr>
@@ -255,7 +256,7 @@ export default function DocketComparisonPage() {
                 Setup fee: Implementation quote<br />
                 Contract commitment: 1-year agreement typical<br />
                 Card processing: 2.8%–3.0% + 30¢ depending on plan<br />
-                Total software overhead varies by quote and fleet size.
+                Total platform overhead varies by quote and fleet size.
               </p>
             </div>
             <div className="p-4 bg-white border border-[#cbe1b8] rounded-lg">
@@ -290,7 +291,7 @@ export default function DocketComparisonPage() {
             <Link href="/features/driver-routes" className="text-[#ea580c] font-semibold hover:underline">
               dumpster driver routing software
             </Link>
-            , every roll-off business owner knows the friction of getting drivers to install and use mobile apps:
+            , every roll-off business owner knows the friction of getting drivers to install and use phone apps:
           </p>
           <ul className="space-y-3 text-sm text-[#475569] mb-4">
             <li className="flex items-start gap-2">
@@ -303,14 +304,62 @@ export default function DocketComparisonPage() {
             </li>
             <li className="flex items-start gap-2">
               <Check size={18} className="text-[#ea580c] flex-shrink-0 mt-0.5" />
-              <span><strong>The RollOS Advantage:</strong> RollOS sends a simple encrypted SMS web link. Drivers tap the text message. It opens in Safari or Chrome instantly. One tap launches GPS directions, snaps delivery photos, and records scale weights. Zero installation, zero logins, zero excuses.</span>
+              <span><strong>The RollOS Advantage:</strong> RollOS sends a simple encrypted SMS web link. Drivers tap the text message and it opens in Safari or Chrome. One tap launches GPS directions, snaps delivery photos, and records scale weights. Zero installation, zero logins, zero excuses.</span>
             </li>
           </ul>
         </div>
 
         {/* When to Choose Docket vs RollOS */}
         <div className="p-8 bg-[#1f2621] text-white rounded-2xl mb-12">
-          <h2 className="text-2xl font-bold mb-4">The Verdict: When to Choose RollOS vs Docket</h2>
+          {/* How to evaluate alternatives */}
+        <div className="mt-12">
+          <h2 className="text-2xl font-bold text-[#1f2d26] mb-4">How to evaluate Docket software alternatives</h2>
+          <p className="text-sm text-[#556658] leading-relaxed mb-4">
+            Whichever Docket alternative you shortlist, run the same five checks. Published pricing versus quote-only: can you see the monthly cost before a sales call? Driver workflow: do drivers install an app, or open an SMS link? Tonnage evidence: does billing attach the scale ticket, or rely on manual entry? Contract terms: annual lock-in, or month-to-month? Data exit: can you export customers and job history if you leave?
+          </p>
+          <p className="text-sm text-[#556658] leading-relaxed mb-6">
+            RollOS answers those checks with published plans on the{' '}
+            <Link href="/pricing" className="text-[#ea580c] font-semibold hover:underline">
+              pricing page
+            </Link>
+            , SMS driver links, scale-ticket billing, no annual contract, and full CSV export. Docket answers with a broader enterprise platform, quote-based pricing per truck, and native driver apps. The right pick depends on fleet size and how much front-office automation you need — the{' '}
+            <Link href="/features/dispatch-board" className="text-[#ea580c] font-semibold hover:underline">
+              dispatch board
+            </Link>{' '}
+            below shows the RollOS side of that trade.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+              <ClickableImage
+                src="/images/screenshots/dumpster-rental-invoicing-bookings.png"
+                alt="Docket software alternatives dispatch board showing jobs, drivers and statuses"
+                width={1280}
+                height={800}
+                badge="Dispatch"
+                caption="Demo bookings board: jobs and statuses without an app install."
+                className="w-full h-auto object-cover"
+              />
+            </div>
+            <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+              <ClickableImage
+                src="/images/screenshots/dumpster-rental-invoicing-payments.png"
+                alt="Payments ledger showing deposits, balances and booking fees by job"
+                width={1280}
+                height={800}
+                badge="Payments"
+                caption="Demo payments ledger: the billing side of the comparison."
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+          <div className="text-center">
+            <Link href="/signup" className="btn btn-orange">
+              Start Free on RollOS <ArrowRight size={14} />
+            </Link>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold mb-4">The Verdict: When to Choose RollOS vs Docket</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-[#cbd5cc] leading-relaxed">
             <div>
               <strong className="text-white text-base block mb-2">Choose Docket if:</strong>
@@ -325,7 +374,7 @@ export default function DocketComparisonPage() {
               <ul className="space-y-2 list-disc pl-4 text-white">
                 <li>You are a small or mid-size roll-off hauler running 1–25+ trucks.</li>
                 <li>You want to get dumpster bookings and revenue while you sleep with a 24/7 website widget.</li>
-                <li>You want to keep 100% of your rental money and stop paying bloated software bills.</li>
+                <li>You want to keep 100% of your rental money and stop paying bloated subscription bills.</li>
                 <li>You want drivers to use fast SMS links with zero app downloads or login headaches.</li>
                 <li>You want to be up and running today in 3 minutes without a sales demo.</li>
               </ul>
@@ -339,7 +388,7 @@ export default function DocketComparisonPage() {
             Compare Other Roll-Off Dumpster Rental Software Alternatives
           </h3>
           <p className="text-xs text-[#556658] mb-4 leading-relaxed">
-            Evaluating multiple platforms? Explore our side-by-side operational reviews against other major waste and dumpster software providers:
+            Evaluating multiple platforms? Explore our side-by-side operational reviews against other major waste and dumpster platforms:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
             <Link
