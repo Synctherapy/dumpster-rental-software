@@ -247,16 +247,16 @@ export default function DispatchBoardFeaturePage() {
           </p>
           <ol className="list-decimal pl-5 space-y-3 text-sm text-[#415346] leading-relaxed">
             <li>
-              <strong>Create the booking.</strong> Start a booking with the dumpster size, the delivery address, and the dates. Jobs placed through your online booking page arrive the same way.
+              <strong>Create the booking.</strong> Start a booking with the dumpster size and the dates. Jobs placed through your online booking page arrive the same way.
             </li>
             <li>
-              <strong>Open the job.</strong> Open the job from the board to see the customer details, the size that was booked, and the scheduled dates in one place.
+              <strong>Open the job.</strong> Select the job on the board to open its job drawer, which is where assignment and status changes happen.
             </li>
             <li>
               <strong>Assign a container and a driver.</strong> Choose an available container of the right size, then pick the driver who will run the job.
             </li>
             <li>
-              <strong>Dispatch the job.</strong> Once the container and driver are set, dispatch the job so the delivery is on the schedule.
+              <strong>Dispatch the job.</strong> Once the container and driver are set, dispatching the job marks the container as on site and reserved for that rental.
             </li>
             <li>
               <strong>See the can on site.</strong> After dispatch, the container shows as on site, so the office can see where every can is without a phone call.
@@ -284,11 +284,11 @@ export default function DispatchBoardFeaturePage() {
             Job and fleet management on one screen
           </h2>
           <p className="text-sm text-[#556658] leading-relaxed">
-            Good job management means the dispatcher can answer most questions without leaving the screen. RollOS keeps the day-to-day work of a waste hauling business in a few connected views.
+            RollOS keeps the day-to-day management of a waste hauling business in a few connected views: the board, bookings, the calendar, inventory, drivers, and payments. Fleet management starts with knowing which can is where, and each view below answers one part of that.
           </p>
           <ul className="list-disc pl-5 space-y-3 text-sm text-[#415346] leading-relaxed">
             <li>
-              <strong>The board and job drawer.</strong> Open any job to see its details, assign a can and a driver, and change the status without losing your place on the board. Everything about the job stays in one drawer, so you are not hunting through separate screens to finish a single change.
+              <strong>The board and job drawer.</strong> Open any job to see its details, assign a can and a driver, and change the status, all from the board.
             </li>
             <li>
               <strong>A searchable bookings list.</strong> Search your bookings to find a job for a customer quickly, instead of digging through notes and messages.
@@ -297,17 +297,17 @@ export default function DispatchBoardFeaturePage() {
               <strong>A delivery and pickup calendar.</strong> See what is scheduled for each day, so you can spot a crowded day before it becomes a problem.
             </li>
             <li>
-              <strong>Live inventory.</strong> Check which sizes are available before you promise a date, so booking and inventory stay in step. Knowing what is free before you commit to a date means fewer surprises for your office and your drivers.
+              <strong>Live inventory.</strong> Check which sizes are available before you promise a date, so booking and inventory stay in step. The inventory view shows container availability, and reservations enforce size and date capacity.
             </li>
             <li>
-              <strong>Drivers and route links.</strong> Keep your drivers and the route links sent to them together, ready for the next dispatch.
+              <strong>Drivers and route links.</strong> Manage your crew in one place, send secure route links or SMS invites, and use Cancel route links to end a driver&apos;s access immediately.
             </li>
             <li>
-              <strong>A payment ledger.</strong> Review payments in a ledger, so billing questions are easier to answer.
+              <strong>A payment ledger.</strong> The payments view lists recorded payments and exports them to CSV.
             </li>
           </ul>
           <p className="text-sm text-[#556658] leading-relaxed">
-            Want the wider picture on equipment and tools? Our guide to{' '}
+            Want the wider picture? Our guide to{' '}
             <Link href="/blog/roll-off-fleet-software" className="font-semibold text-[#ea580c] hover:underline">
               roll-off fleet software
             </Link>{' '}
@@ -328,26 +328,25 @@ export default function DispatchBoardFeaturePage() {
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">Do drivers need to install anything?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              No. Drivers get a route link, so there is no app to install and no app store download. They open the link on a phone and work through the job.
+              No. Drivers get a route link, so there is no app to install and no app store download. They open the link on a phone and work through the job. The driver can mark the job en route, upload a JPEG or PNG delivery photo under 8 MB, mark it delivered, and later mark it picked up. Each link is signed for that driver and shows only the jobs assigned to them. Links expire the day after the pickup they were sent for, and Cancel route links on the Drivers page ends a driver&apos;s access right away.
             </p>
           </div>
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">How is double-booking prevented?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              Reservations enforce size and date capacity, so a size that is already out on jobs cannot be promised again for the same dates. Online booking and your physical inventory stay in step.
+              Reservations enforce size and date capacity, so a size that is already out on jobs cannot be promised again for the same dates. Online booking and your physical inventory stay in step. Each booking key is unique, and reservations use locks so two people cannot claim the last can of a size at the same moment. Booking dates remain the rental dates used for invoicing, so if a pickup runs late, update the pickup date to the actual rental end before you invoice.
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-bold text-[#1f2d26] mb-1">What happens to a container after pickup?</h3>
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-1">What happens to a can after pickup?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              When the job is marked picked up, the container returns to available inventory and is ready to assign to the next job.
+              When the job is marked picked up, the container returns to available inventory and is ready to assign to the next job. After pickup you enter the actual tonnage and close the invoice. Tonnage is entered manually, and dump-ticket OCR is not part of the product today. Extra days and tons use the pricing agreed at booking, so later pricing edits do not change earlier rentals.
             </p>
           </div>
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">How are swaps handled?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              A swap runs as a single ticket. It links the new bin serial number and routes the full can to the dump, so the drop and the pull stay together on one job.
-            </p>
+              A swap runs as a single ticket. It links the new bin serial number and routes the full can to the dump, so the drop and the pull stay together on one job. Construction contractors often fill a large dumpster and need an immediate replacement, and a swap covers that without booking two separate jobs.            </p>
           </div>
         </div>
       </section>
