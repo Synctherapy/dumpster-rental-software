@@ -12,11 +12,12 @@ import { Footer } from '@/components/footer';
 import { RelatedQuestion } from '@/components/related-question';
 import { FAQPageSchema, ArticleSchema } from '@/components/schema-org';
 import { BlogCroInfographic } from '@/components/blog-cro-infographic';
+import { ClickableImage } from '@/components/ui/clickable-image';
 
 export const metadata = {
   title: 'How to Start a Dumpster Rental Business (2026 Step-by-Step Guide)',
   description:
-    'Learn how to start a dumpster rental business from scratch. Comprehensive guide covering startup costs ($60k–$150k lean, $141k–$235k commercial), CDL rules, roll-off equipment, pricing, and 24/7 online booking.',
+    'How to start a dumpster rental business: startup costs ($98k–$235k), CDL rules, equipment, pricing, and 24/7 booking setup, step by step.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com/blog/how-to-start-a-dumpster-rental-business',
   },
@@ -59,7 +60,7 @@ export default function HowToStartDumpsterBusinessPage() {
         description="Comprehensive operator guide on how to start a dumpster rental business: equipment costs, DOT requirements, container pricing, and operations."
         url="/blog/how-to-start-a-dumpster-rental-business"
         datePublished="2026-10-15"
-        dateModified="2026-10-15"
+        dateModified="2026-12-06"
       />
       <FAQPageSchema faqs={faqs} />
       <MarketingNav currentPath="/blog" />
@@ -122,8 +123,17 @@ export default function HowToStartDumpsterBusinessPage() {
           </p>
         </div>
 
+        {/* On this page */}
+        <div className="flex flex-wrap items-center gap-2 p-3 bg-[#f2f6ee] border border-[#d8e2cf] rounded-xl text-xs font-semibold text-[#445548] mb-10">
+          <span className="text-[#6d826a] px-2 font-bold uppercase text-[10px] tracking-wider">On this page:</span>
+          <a href="#startup-costs" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">Startup Costs</a>
+          <a href="#equipment" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">Equipment</a>
+          <a href="#business-ideas" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">Business Ideas</a>
+          <a href="#faq" className="px-2.5 py-1 rounded-md bg-white hover:text-[#ea580c] transition-colors border border-[#d8e2cf]/50">FAQ</a>
+        </div>
+
         {/* Section 1: Startup Costs */}
-        <section className="mb-12">
+        <section className="mb-12" id="startup-costs">
           <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26] mb-4">
             1. Startup Costs: How Much Capital Do You Need to Start a Dumpster Rental Business?
           </h2>
@@ -162,9 +172,9 @@ export default function HowToStartDumpsterBusinessPage() {
                   <td className="p-3.5">$6,000 – $12,000 (~$10k–$12k/yr commercial auto)</td>
                 </tr>
                 <tr>
-                  <td className="p-3.5 font-semibold">Software &amp; Website</td>
+                  <td className="p-3.5 font-semibold">Booking System &amp; Website</td>
                   <td className="p-3.5">$0 – $350 (RollOS Free Plan)</td>
-                  <td className="p-3.5">$500 – $2,500 (Legacy software setup)</td>
+                  <td className="p-3.5">$500 – $2,500 (Legacy platform setup)</td>
                 </tr>
                 <tr>
                   <td className="p-3.5 font-semibold">Working Capital (Fuel &amp; Tipping Buffer)</td>
@@ -179,23 +189,28 @@ export default function HowToStartDumpsterBusinessPage() {
               </tbody>
             </table>
           </div>
+          <div className="text-center mt-6">
+            <Link href="/signup" className="btn btn-orange text-xs">
+              Start Free Demo <ArrowRight size={13} />
+            </Link>
+          </div>
         </section>
 
         {/* Visual Launch Roadmap Infographic & CRO Callout */}
         <BlogCroInfographic
           badge="HAULER LAUNCH BLUEPRINT"
           title="How to Start a Dumpster Rental Business: The 5-Phase Launch Roadmap"
-          description="Follow the operational roadmap: legal formation, equipment acquisition, landfill tipping accounts, free dispatch software setup, and contractor customer acquisition."
+          description="Follow the operational roadmap: business formation, equipment acquisition, landfill tipping accounts, free dispatch setup, and contractor customer acquisition."
           src="/images/infographics/how-to-start-dumpster-rental-business-roadmap.jpg"
           alt="How to start a dumpster rental business 5-phase hauler launch roadmap infographic"
           caption="Figure 1: The complete 5-phase roadmap for starting a profitable roll-off dumpster rental business. Avoid expensive $2,500 software setups early on by running your first truck on RollOS's $0/month Free Plan."
           ctaTitle="Launch Your Dumpster Rental Business in 5 Minutes"
-          ctaSubtitle="Start with RollOS's permanent $0/month Free Plan ($12 checkout fee paid by customer). Unlimited bookings, instant driver SMS, and 0% commission."
+          ctaSubtitle="Start with RollOS's permanent $0/month Free Plan ($12 checkout fee paid by customer). Unlimited bookings, driver SMS links, and 0% commission."
           ctaButtonText="Start Free on RollOS ($0/mo)"
         />
 
         {/* Section 2: Equipment */}
-        <section className="mb-12">
+        <section className="mb-12" id="equipment">
           <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26] mb-4">
             2. Choosing Your Equipment: Roll-Off Truck vs. Dump Trailer
           </h2>
@@ -222,7 +237,7 @@ export default function HowToStartDumpsterBusinessPage() {
             <li className="flex items-start gap-2.5">
               <span className="text-[#628f34] font-bold shrink-0">✓</span>
               <span>
-                <strong>Cable Hoist Truck (Best for heavy commercial 30 &amp; 40-yard bins):</strong> Heavy-duty industry standard for hauling concrete, heavy demolition, and large construction containers.
+                <strong>Cable Hoist Truck (Best for heavy commercial 30 &amp; 40-yard bins):</strong> Heavy-duty standard for hauling concrete, heavy demolition, and large job-site containers.
               </span>
             </li>
           </ul>
@@ -253,10 +268,61 @@ export default function HowToStartDumpsterBusinessPage() {
               <div className="text-xs font-bold text-[#ea580c] uppercase tracking-wider mb-1">Top Earner #2</div>
               <h3 className="text-lg font-bold text-[#1f2d26] mb-2">20-Yard Dumpsters</h3>
               <p className="text-xs text-[#556658] leading-relaxed mb-3">
-                Dimensions: 16&apos;–20&apos; long × 8&apos; wide × 4.5&apos; high. The undisputed industry standard. Used by general contractors, carpet/flooring tear-outs, and estate cleanouts. Holds 6 pickup truck loads.
+                Dimensions: 16&apos;–20&apos; long × 8&apos; wide × 4.5&apos; high. The undisputed standard size. Used by general contractors, carpet/flooring tear-outs, and estate cleanouts. Holds 6 pickup truck loads.
               </p>
               <div className="text-xs font-semibold text-[#2e7d32]">Average Rental Price: $425 – $550</div>
             </div>
+          </div>
+          <div className="text-center mt-6">
+            <Link href="/signup" className="btn btn-orange text-xs">
+              Start Free Demo <ArrowRight size={13} />
+            </Link>
+          </div>
+        </section>
+
+        {/* Business ideas & cost discipline */}
+        <section className="mb-12" id="business-ideas">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26] mb-4">
+            Business ideas and first-year cost discipline
+          </h2>
+          <p className="text-base text-[#4a5f4e] leading-relaxed mb-4">
+            The strongest dumpster rental business ideas start narrow. Roofing tear-offs give a new rental business repeat contractor work on a predictable schedule. Homeowner cleanout ideas — estate cleanouts, renovation debris, garage and yard cleanups — fill weekday gaps between contractor jobs. Concrete and washout ideas suit operators who can handle heavy loads and short hauls to the transfer station. Each of these business ideas works because the customer already needs the container before they search; your job is to be the rental business that answers first.
+          </p>
+          <p className="text-base text-[#4a5f4e] leading-relaxed mb-4">
+            Cost discipline decides whether those ideas survive year one. Disposal cost is the largest variable expense in a dumpster rental business, so price every rental business quote with the tipping cost inside it, not as an afterthought. Hold a working-capital buffer for fuel and tipping before you start, and track expense per haul against the benchmarks in our{' '}
+            <Link href="/blog/dumpster-rental-profit-margins" className="text-[#ea580c] font-semibold hover:underline">
+              dumpster rental profit margins guide
+            </Link>
+            . A rental business that starts lean, prices from real cost numbers, and collects overweight charges on every load keeps the 15–25% net that makes the business worth starting.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+              <ClickableImage
+                src="/images/screenshots/dumpster-rental-invoicing-bookings.png"
+                alt="Bookings list for a new dumpster rental business showing jobs and dates"
+                width={1280}
+                height={800}
+                badge="Bookings"
+                caption="Demo bookings list: the first jobs of a new rental business."
+                className="w-full h-auto object-cover"
+              />
+            </div>
+            <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+              <ClickableImage
+                src="/images/screenshots/dumpster-rental-invoicing-containers.png"
+                alt="Containers screen showing dumpster sizes and availability for a startup fleet"
+                width={1280}
+                height={800}
+                badge="Containers"
+                caption="Demo containers view: a starter fleet, tracked from day one."
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+          <div className="text-center">
+            <Link href="/signup" className="btn btn-orange text-xs">
+              Start Free Demo <ArrowRight size={13} />
+            </Link>
           </div>
         </section>
 
@@ -266,7 +332,7 @@ export default function HowToStartDumpsterBusinessPage() {
             4. Legal, DOT &amp; Customer Contract Protection
           </h2>
           <p className="text-base text-[#4a5f4e] leading-relaxed mb-4">
-            Before taking your first paid drop, secure your legal and liability protection:
+            Before taking your first paid drop, secure your liability protection:
           </p>
           <ul className="space-y-3 my-4 text-sm text-[#3d4f42]">
             <li>• <strong>Entity Formation:</strong> Form an LLC to protect your personal assets from property damage or highway liability.</li>
@@ -292,10 +358,10 @@ export default function HowToStartDumpsterBusinessPage() {
             5. Operations: Setting Up Your Dumpster Rental Software &amp; Online Booking
           </h2>
           <p className="text-base text-[#4a5f4e] leading-relaxed mb-4">
-            The biggest rookie mistake new haulers make is managing customer bookings and dispatches with pen and paper or a messy phone notes app.
+            The biggest rookie mistake new haulers make is managing bookings and dispatches with pen and paper or a messy phone notes app.
           </p>
           <p className="text-sm md:text-base text-[#4a5f4e] leading-relaxed mb-4">
-            When you’re driving down the highway at 60 MPH, you cannot safely take down credit card numbers or check container availability. Many residential customers search for dumpsters after hours; if you don’t have an online booking system, they click the next hauler on Google.
+            When you’re driving down the highway at 60 MPH, you cannot safely take down credit card numbers or check container availability. Many residential customers search for dumpsters after hours; if you don’t have a booking system, they click the next hauler on Google.
           </p>
 
           {/* Reverse Silo CTA to RollOS Home & Features */}
@@ -305,7 +371,7 @@ export default function HowToStartDumpsterBusinessPage() {
               <span>THE ZERO-RISK STARTUP STACK</span>
             </div>
             <h3 className="text-xl font-bold text-[#1f2d26] mb-2">
-              Start Taking Dumpster Bookings 24/7 with $0 Monthly Software Bills
+              Start Taking Dumpster Bookings 24/7 with $0 Monthly Platform Bills
             </h3>
             <p className="text-xs md:text-sm text-[#556658] leading-relaxed mb-5">
               Legacy waste software platforms typically require custom sales quotes, annual contracts, and expensive onboarding fees. With RollOS{' '}
@@ -351,7 +417,7 @@ export default function HowToStartDumpsterBusinessPage() {
             Ready to Launch Your Dumpster Rental Fleet?
           </h3>
           <p className="text-xs md:text-sm text-[#9bb0a0] max-w-xl mx-auto mb-6 leading-relaxed">
-            Get your online booking page, customer liability waivers, and visual dispatch board running in under 5 minutes.
+            Get your booking page, customer liability waivers, and visual dispatch board running in under 5 minutes.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link href="/" className="btn btn-orange text-xs">
