@@ -14,7 +14,7 @@ import { Footer } from '@/components/footer';
 import { RelatedQuestion } from '@/components/related-question';
 
 export const metadata = {
-  title: 'Roll-Off Dispatch Software — Visual Drag & Drop Whiteboard',
+  title: 'Roll Off Dispatch Software for Dumpster Haulers',
   description:
     'Manage roll-off containers, drivers, swaps, and pickups with an intuitive drag-and-drop dispatch board. Track container locations, eliminate whiteboards, and prevent double-booking.',
   alternates: {
@@ -93,10 +93,10 @@ export default function DispatchBoardFeaturePage() {
           PILLAR 02 · ROLL-OFF DISPATCH BOARD & FLEET CONTROL
         </div>
         <h1 className="text-3xl md:text-5xl font-extrabold text-[#20302a] leading-tight mb-4">
-          Roll-off dispatch software that replaces the dry-erase whiteboard.
+          Roll off dispatch software that replaces the dry-erase whiteboard.
         </h1>
         <p className="text-lg text-[#556658] leading-relaxed mb-8 max-w-3xl">
-          Tired of text message chains, lost post-it notes, and wondering which driver has can #14? RollOS gives you a clean visual dispatch board where you can see every container, reorder driver stops with drag-and-drop ease, and dispatch runs in seconds.
+          Tired of text message chains, lost post-it notes, and wondering which driver has can #14? RollOS gives you a clean visual dispatch board where you can see every container, reorder driver jobs with drag-and-drop ease, and dispatch runs in seconds.
         </p>
 
         {/* Primary CTA Buttons */}
@@ -171,7 +171,7 @@ export default function DispatchBoardFeaturePage() {
               Reorder stops and assign drivers in 2 clicks.
             </h2>
             <p className="text-xs md:text-sm text-[#556658] leading-relaxed">
-              When a customer calls demanding an urgent morning drop-off or an unexpected landfill delay backs up your day, simply drag the job card to resequence stops or shift it to another driver. Your driver’s phone link updates instantly with zero phone tag.
+              When a customer calls demanding an urgent morning drop-off or an unexpected delay at the transfer station backs up your day, simply drag the job card to resequence runs or shift it to another driver. Your driver’s phone link updates instantly with zero phone tag.
             </p>
             <div className="space-y-2.5 text-xs text-[#415346] pt-2">
               <div className="flex items-center gap-2">
@@ -197,7 +197,7 @@ export default function DispatchBoardFeaturePage() {
               height={750}
               className="w-full h-auto object-cover"
               badge="Delivery & Pickup Calendar"
-              caption="Roll-off container delivery and pickup calendar dispatch view: drag stops and resequence driver routes."
+              caption="Roll-off container delivery and pickup calendar dispatch view: drag jobs and resequence driver routes."
             />
           </div>
         </div>
@@ -236,12 +236,128 @@ export default function DispatchBoardFeaturePage() {
         </div>
       </section>
 
+      {/* Workflow: booking to pickup */}
+      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
+        <div className="max-w-3xl mx-auto space-y-4">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26]">
+            How roll-off dispatch works, from booking to pickup
+          </h2>
+          <p className="text-sm text-[#556658] leading-relaxed">
+            Every job in RollOS follows the same path, so your office and your drivers always know what comes next. Whether you run a handful of cans or a full waste hauling operation, the workflow below takes a job from the first booking to a closed invoice.
+          </p>
+          <ol className="list-decimal pl-5 space-y-3 text-sm text-[#415346] leading-relaxed">
+            <li>
+              <strong>Create the booking.</strong> Start a booking with the dumpster size, the delivery address, and the dates. Jobs placed through your online booking page arrive the same way.
+            </li>
+            <li>
+              <strong>Open the job.</strong> Open the job from the board to see the customer details, the size that was booked, and the scheduled dates in one place.
+            </li>
+            <li>
+              <strong>Assign a container and a driver.</strong> Choose an available container of the right size, then pick the driver who will run the job.
+            </li>
+            <li>
+              <strong>Dispatch the job.</strong> Once the container and driver are set, dispatch the job so the delivery is on the schedule.
+            </li>
+            <li>
+              <strong>See the can on site.</strong> After dispatch, the container shows as on site, so the office can see where every can is without a phone call.
+            </li>
+            <li>
+              <strong>Send the driver a route link.</strong> The driver receives an expiring route link. There is no app to install and nothing to download.
+            </li>
+            <li>
+              <strong>Update the status in the field.</strong> The driver marks the job en route, uploads a delivery photo, and then marks it delivered.
+            </li>
+            <li>
+              <strong>Complete the pickup.</strong> When the driver marks the job picked up, the container returns to available inventory and can be assigned to the next job.
+            </li>
+            <li>
+              <strong>Enter tonnage and close the invoice.</strong> Enter the actual tonnage from the pickup, and close the invoice so billing is finished on the same job.
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      {/* Job and fleet management */}
+      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
+        <div className="max-w-3xl mx-auto space-y-4">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26]">
+            Job and fleet management on one screen
+          </h2>
+          <p className="text-sm text-[#556658] leading-relaxed">
+            Good job management means the dispatcher can answer most questions without leaving the screen. RollOS keeps the day-to-day work of a waste hauling business in a few connected views.
+          </p>
+          <ul className="list-disc pl-5 space-y-3 text-sm text-[#415346] leading-relaxed">
+            <li>
+              <strong>The board and job drawer.</strong> Open any job to see its details, assign a can and a driver, and change the status without losing your place on the board. Everything about the job stays in one drawer, so you are not hunting through separate screens to finish a single change.
+            </li>
+            <li>
+              <strong>A searchable bookings list.</strong> Search your bookings to find a job for a customer quickly, instead of digging through notes and messages.
+            </li>
+            <li>
+              <strong>A delivery and pickup calendar.</strong> See what is scheduled for each day, so you can spot a crowded day before it becomes a problem.
+            </li>
+            <li>
+              <strong>Live inventory.</strong> Check which sizes are available before you promise a date, so booking and inventory stay in step. Knowing what is free before you commit to a date means fewer surprises for your office and your drivers.
+            </li>
+            <li>
+              <strong>Drivers and route links.</strong> Keep your drivers and the route links sent to them together, ready for the next dispatch.
+            </li>
+            <li>
+              <strong>A payment ledger.</strong> Review payments in a ledger, so billing questions are easier to answer.
+            </li>
+          </ul>
+          <p className="text-sm text-[#556658] leading-relaxed">
+            Want the wider picture on equipment and tools? Our guide to{' '}
+            <Link href="/blog/roll-off-fleet-software" className="font-semibold text-[#ea580c] hover:underline">
+              roll-off fleet software
+            </Link>{' '}
+            covers it in more depth.
+          </p>
+        </div>
+      </section>
+
+      {/* Q&A */}
+      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
+        <div className="max-w-3xl mx-auto space-y-5">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-[#1f2d26]">
+            Roll-off dispatch questions
+          </h2>
+          <p className="text-sm text-[#556658] leading-relaxed">
+            These are common questions for any operator moving off a whiteboard and a stack of text messages. Each answer describes how the workflow above behaves today.
+          </p>
+          <div>
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-1">Do drivers need to install anything?</h3>
+            <p className="text-sm text-[#556658] leading-relaxed">
+              No. Drivers get a route link, so there is no app to install and no app store download. They open the link on a phone and work through the job.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-1">How is double-booking prevented?</h3>
+            <p className="text-sm text-[#556658] leading-relaxed">
+              Reservations enforce size and date capacity, so a size that is already out on jobs cannot be promised again for the same dates. Online booking and your physical inventory stay in step.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-1">What happens to a container after pickup?</h3>
+            <p className="text-sm text-[#556658] leading-relaxed">
+              When the job is marked picked up, the container returns to available inventory and is ready to assign to the next job.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-1">How are swaps handled?</h3>
+            <p className="text-sm text-[#556658] leading-relaxed">
+              A swap runs as a single ticket. It links the new bin serial number and routes the full can to the dump, so the drop and the pull stay together on one job.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Connected Pillars / Internal Linking */}
       <section className="max-w-5xl mx-auto px-6 py-12 border-t border-[#e2e8da]">
         <div className="text-center max-w-xl mx-auto mb-8">
           <h3 className="text-xl font-bold text-[#1f2d26]">Where Does The Order Go Next?</h3>
           <p className="text-xs text-[#556658]">
-            RollOS links dispatch directly to customer checkout, driver mobile routes, and landfill billing. Part of our unified <Link href="/" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">dumpster rental software</Link> platform:
+            RollOS links dispatch directly to customer checkout, driver mobile routes, and tonnage billing. Part of our unified <Link href="/" className="font-semibold text-[#1f2d26] underline hover:text-[#ea580c]">dumpster rental software</Link> platform:
           </p>
         </div>
 
