@@ -24,11 +24,12 @@ import { SoftwareApplicationSchema, FAQPageSchema } from '@/components/schema-or
 import { WorkflowVisualizer } from '@/components/workflow-visualizer';
 import { CheckoutReceiptPreview } from '@/components/checkout-receipt-preview';
 import { FounderNoteSection } from '@/components/founder-contact';
+import { ClickableImage } from '@/components/ui/clickable-image';
 
 export const metadata = {
   title: 'Dumpster Rental Software — Free Online Booking & Dispatch | RollOS',
   description:
-    'Dumpster rental software that books jobs and collects payments while you sleep. Free 24/7 online booking widget, visual dispatch board, and SMS driver routes. $0/mo free plan.',
+    'Dumpster rental software that books jobs and collects payments while you sleep. Free 24/7 online booking, dispatch board, SMS driver routes. $0/mo free plan.',
   alternates: {
     canonical: 'https://rolloffdumpstersoftware.com',
   },
@@ -88,7 +89,7 @@ export default function Home() {
           {
             question: 'What do the Starter ($29/mo) and Growth ($99/mo) plans include?',
             answer:
-              'The Starter Plan ($29/mo with a 14-day free trial) unlocks offline cash/check logging and 1-way calendar sync via an .ics subscription feed to Google Calendar or Apple Calendar. The Growth Fleet Plan ($99/mo) adds high-value front-office automation: Missed-Call SMS Auto-Textback (instantly texts callers a booking link when you miss calls while driving; saving just 2 rentals a month at $450 is $900 in extra bookings, or 3 rentals is $1,350) and the VIP Contractor Net-30 Portal (1-click swap requests and automated Net-30 monthly invoicing for roofers ordering 5–15 bins/month), plus multi-truck fleet dispatch.',
+              'The Starter Plan ($29/mo with a 14-day free trial) unlocks offline cash/check logging and 1-way calendar sync via an .ics subscription feed to Google Calendar or Apple Calendar. The Growth Fleet Plan ($99/mo) adds high-value front-office automation: Missed-Call SMS Auto-Textback (instantly texts callers a booking link when you miss calls while driving; saving just 2 rentals a month at $450 is $900 in extra bookings, or 3 rentals is $1,350) and the VIP Contractor Net-30 Portal (1-click swaps and automated Net-30 monthly invoicing for roofers ordering 5–15 dumpsters a month), plus multi-truck dispatch.',
           },
           {
             question: 'How do I get paid for dumpster rentals?',
@@ -240,7 +241,7 @@ export default function Home() {
             60-SECOND PRODUCT TOUR
           </div>
           <h2 style={{ fontSize: 32, marginBottom: 12 }}>
-            Watch how an online dumpster booking flows in real time
+            Watch dumpster rental software move a booking from checkout to dispatch
           </h2>
           <p style={{ color: '#4a5d4e', fontSize: 16 }}>
             From customer checkout to dispatch board to driver turn-by-turn navigation.
@@ -267,6 +268,118 @@ export default function Home() {
 
         {/* Interactive Clickable Lightbox Component */}
         <ScreenshotLightbox />
+      </section>
+
+      {/* Management features: booking, dispatch, billing */}
+      <section className="px-6 py-12 max-w-[1240px] mx-auto">
+        <div className="text-center max-w-3xl mx-auto mb-8">
+          <div className="eyebrow" style={{ color: '#82956d', marginBottom: 10 }}>
+            ONE SYSTEM FOR THE WHOLE OPERATION
+          </div>
+          <h2 style={{ fontSize: 32, marginBottom: 12 }}>
+            Dumpster rental software features for booking, dispatch, and billing
+          </h2>
+          <p style={{ color: '#4a5d4e', fontSize: 16 }}>
+            RollOS rental software replaces the whiteboard, the spreadsheet, and the payment chase with one management system built for waste haulers.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+          <div className="p-6 bg-white border border-[#dde4d4] rounded-2xl shadow-sm">
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-2">Booking and job management</h3>
+            <p className="text-sm text-[#475569] leading-relaxed mb-3">
+              Every online booking becomes a job on your dispatch board with the waiver and payment attached. Job tracking follows each rental from reservation to pickup, and container availability management stops double-bookings before they happen. Customer management keeps every account's history one click away, and your team sees the same live board instead of texting screenshots back and forth.
+            </p>
+            <Link href="/features/online-booking" className="text-sm font-bold text-[#ea580c] hover:underline">
+              See the booking features →
+            </Link>
+          </div>
+          <div className="p-6 bg-white border border-[#dde4d4] rounded-2xl shadow-sm">
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-2">Dispatch and driver tools</h3>
+            <p className="text-sm text-[#475569] leading-relaxed mb-3">
+              Dispatch management tools assign drivers, sequence the day's stops, and send SMS route links your team opens in any phone browser. Status tracking updates as drivers work, and delivery photos and scale tickets come back attached to the job, so billing never waits on a driver's camera roll. The whole team works from one dispatch management view.
+            </p>
+            <Link href="/features/dispatch-board" className="text-sm font-bold text-[#ea580c] hover:underline">
+              See the dispatch features →
+            </Link>
+          </div>
+          <div className="p-6 bg-white border border-[#dde4d4] rounded-2xl shadow-sm">
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-2">Billing, tonnage, and payments</h3>
+            <p className="text-sm text-[#475569] leading-relaxed mb-3">
+              Billing runs off the scale ticket: enter the tonnage, and overage billing charges the card on file at your agreed rate. Payment tracking reconciles deposits, balances, and booking fees in one ledger, and Net-30 billing tools invoice contractor accounts monthly with the evidence attached. Account management for repeat contractors stays attached to every invoice.
+            </p>
+            <Link href="/features/tonnage-billing" className="text-sm font-bold text-[#ea580c] hover:underline">
+              See the billing features →
+            </Link>
+          </div>
+          <div className="p-6 bg-white border border-[#dde4d4] rounded-2xl shadow-sm">
+            <h3 className="text-lg font-bold text-[#1f2d26] mb-2">Built for waste operations</h3>
+            <p className="text-sm text-[#475569] leading-relaxed mb-3">
+              Unlike generic field-service systems, these solutions speak waste: container sizes, included tonnage, extra-day rates, and transfer-station scale slips. A Stripe integration handles payments inside your own account, and calendar sync keeps your existing tools in the loop. Try the live demo below, or compare plans first.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <Link href="/demo" className="text-sm font-bold text-[#ea580c] hover:underline">
+                Open the live demo →
+              </Link>
+              <Link href="/pricing" className="text-sm font-bold text-[#ea580c] hover:underline">
+                Compare plans →
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+            <ClickableImage
+              src="/images/screenshots/dumpster-rental-invoicing-bookings.png"
+              alt="Dumpster rental software bookings list with job status, dates and driver assignments"
+              width={1280}
+              height={800}
+              badge="Bookings"
+              caption="Demo bookings list: every job with its status and dates."
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+            <ClickableImage
+              src="/images/screenshots/dumpster-rental-invoicing-payments.png"
+              alt="Payments ledger showing deposits, balances and booking fees per job"
+              width={1280}
+              height={800}
+              badge="Payments"
+              caption="Demo payments ledger: billing reconciled per job."
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+            <ClickableImage
+              src="/images/screenshots/dumpster-rental-invoicing-containers.png"
+              alt="Containers screen showing dumpster sizes and availability for booking management"
+              width={1280}
+              height={800}
+              badge="Containers"
+              caption="Demo containers view: availability behind every booking."
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-sm">
+            <ClickableImage
+              src="/images/screenshots/dumpster-rental-invoicing-customers.png"
+              alt="Customers screen tying rental history and billing records to each account"
+              width={1280}
+              height={800}
+              badge="Customers"
+              caption="Demo customers view: history and billing in one record."
+              className="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+
+        <div className="text-center mt-8">
+          <Link href="/signup" className="btn btn-orange">
+            Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+          </Link>
+        </div>
       </section>
 
       {/* 5. Donald Miller 3-Step Success Plan */}
@@ -307,7 +420,7 @@ export default function Home() {
               <strong>No website?</strong> Put your custom link (<code className="text-xs bg-[#f4f7f2] px-1.5 py-0.5 rounded text-[#223326] font-semibold">rolloffdumpstersoftware.com/book/yourcompany</code>) directly on your Google Business Profile &amp; Facebook.
             </p>
             <p className="text-sm text-[#475569] leading-relaxed">
-              <strong>Already have a website?</strong> Copy-paste one line of embed code into WordPress, Wix, Squarespace, or GoDaddy. Setup takes 3 minutes, customers pay upfront, and you keep 100% of your rental money.
+              <strong>Already have a website?</strong> Copy-paste one line of embed code into WordPress, Wix, Squarespace, or GoDaddy. Setup takes 3 minutes, customers pay upfront, and every rental dollar stays yours.
             </p>
           </div>
 
@@ -319,7 +432,7 @@ export default function Home() {
               Wake Up to Paid Orders & 1-Tap Dispatch
             </h3>
             <p className="text-sm text-[#475569] leading-relaxed">
-              Homeowners reserve and pay upfront while you sleep. Drivers receive instant SMS magic links with turn-by-turn navigation and camera delivery proof. You keep 100% of your rental money.
+              Homeowners reserve and pay upfront while you sleep. Drivers receive SMS magic links with turn-by-turn navigation and camera delivery proof. Rental revenue lands in your Stripe account, not ours.
             </p>
           </div>
         </div>
@@ -328,6 +441,11 @@ export default function Home() {
       {/* 5. Interactive ROI & Savings Calculator Section */}
       <section id="calculator" className="px-6 py-12 max-w-[1040px] mx-auto">
         <SavingsCalculator showTitle={true} />
+        <div className="text-center mt-8">
+          <Link href="/signup" className="btn btn-orange">
+            Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+          </Link>
+        </div>
       </section>
 
       {/* 6. Core Features Strip */}
@@ -404,6 +522,9 @@ export default function Home() {
             <Link href="/pricing" className="btn btn-orange text-xs py-2.5 px-4 justify-center whitespace-nowrap">
               Explore Growth Tier ($99) <ArrowRight size={14} />
             </Link>
+            <Link href="/signup" className="btn btn-dark text-xs py-2.5 px-4 justify-center whitespace-nowrap">
+              Start Free in 3 Minutes — No Credit Card
+            </Link>
           </div>
         </div>
       </section>
@@ -418,7 +539,7 @@ export default function Home() {
             You keep 100% of your rental money.
           </h2>
           <p style={{ fontSize: 16, color: '#4a5d4e', lineHeight: 1.7 }}>
-            Why pay Docket, DumpsterSoft, or Jobber hundreds of dollars every month before you haul your first bin?
+            Why pay Docket, DumpsterSoft, or Jobber hundreds of dollars every month before you haul your first load?
             With RollOS, your customers pay a standard $12 online reservation fee at checkout to guarantee their delivery date.
             You keep 100% of your base rental rate, extra day charges, and weight overages.
           </p>
@@ -664,6 +785,11 @@ export default function Home() {
 
         {/* Clean Column & Checkbox Pricing Matrix */}
         <PricingMatrix />
+        <div className="text-center mt-8">
+          <Link href="/signup" className="btn btn-orange">
+            Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+          </Link>
+        </div>
 
         {/* Objection Callout Reassurance */}
         <div className="p-5 bg-white border border-[#dde4d4] rounded-xl my-6 shadow-sm text-left max-w-3xl mx-auto">
@@ -713,10 +839,10 @@ export default function Home() {
             </span>
           </div>
           <p className="text-sm text-[#475569] leading-relaxed mb-3">
-            <strong>Missed-Call SMS Auto-Textback (Powered by Twilio):</strong> When a homeowner calls while you&apos;re driving, <strong>many callers who hit voicemail call the next dumpster company on Google</strong>. Growth Fleet instantly fires a customized text in under 5 seconds (<em>&ldquo;Hey, driving right now! Check prices and reserve a bin here in 60s: [your booking link]&rdquo;</em>). Saving just 2 rentals a month at $450 is $900 in extra bookings (or 3 rentals is $1,350).
+            <strong>Missed-Call SMS Auto-Textback (Powered by Twilio):</strong> When a homeowner calls while you&apos;re driving, <strong>many callers who hit voicemail call the next dumpster company on Google</strong>. Growth Fleet sends a customized text right away (<em>&ldquo;Hey, driving right now! Check prices and reserve a dumpster here in 60s: [your booking link]&rdquo;</em>). Saving just 2 rentals a month at $450 is $900 in extra bookings (or 3 rentals is $1,350).
           </p>
           <p className="text-sm text-[#475569] leading-relaxed mb-3">
-            <strong>VIP Contractor Net-30 Portal:</strong> Roofers and remodelers order 5–15 dumpsters a month. Give them their own self-service portal for <strong>1-click container swap requests</strong> (no 6:00 AM phone calls) and <strong>automated Net-30 monthly invoicing</strong> with attached landfill scale weight slips. Once a contractor has a Net-30 portal with you, they will never switch haulers.
+            <strong>VIP Contractor Net-30 Portal:</strong> Roofers and remodelers order 5–15 dumpsters a month. Give them their own self-service portal for <strong>1-click container swaps</strong> (no 6:00 AM phone calls) and <strong>automated Net-30 monthly invoicing</strong> with attached landfill scale weight slips. Once a contractor has a Net-30 portal with you, they will never switch haulers.
           </p>
           <div className="text-xs font-semibold text-[#065f46] bg-[#ecfdf5] p-3 rounded-lg border border-[#a7f3d0] flex items-center justify-between flex-wrap gap-2">
             <span>🚀 <strong>No-Brainer ROI:</strong> Just 1 recovered dumpster rental ($450) pays for 4+ months of Growth Fleet.</span>
@@ -754,7 +880,7 @@ export default function Home() {
             </div>
           </div>
           <p className="text-xs text-[#64748b] leading-relaxed">
-            <strong>How card fees work:</strong> When a customer pays online, Stripe automatically deducts standard card processing (2.9% + 30¢) at the moment of payment—meaning you never receive a surprise bill at the end of the month. Payouts deposit directly into your business bank account on a rolling 2-day schedule.
+            <strong>How card fees work:</strong> When a customer pays online, Stripe deducts standard card processing (2.9% + 30¢) when the payment is processed—meaning you never receive a surprise bill at the end of the month. Payouts deposit directly into your business bank account on a rolling 2-day schedule.
           </p>
         </div>
 
@@ -762,14 +888,20 @@ export default function Home() {
         <div className="p-5 bg-white border border-[#dde4d4] rounded-xl my-6 shadow-sm text-left max-w-3xl mx-auto">
           <h4 className="text-base font-bold text-[#1f2d26] mb-2 flex items-center gap-2">
             <ShieldCheck size={20} className="text-[#ea580c]" />
-            How do I collect for overweight dumpsters and scale tickets?
+            Collecting for overweight loads and scale tickets
           </h4>
           <p className="text-sm text-[#475569] leading-relaxed mb-3">
-            <strong>Secure Card on File via Stripe:</strong> When a customer books online, their payment method is securely tokenized and saved on file. When your driver picks up the can and you get the landfill scale ticket, enter the actual tonnage into RollOS.
+            <strong>Secure Card on File via Stripe:</strong> When a customer books online, their payment method is securely tokenized and saved on file. After pickup, enter the scale ticket tonnage into RollOS and the overage calculates at your agreed rate.
           </p>
           <p className="text-sm text-[#475569] leading-relaxed">
             Overages calculate automatically at the rate agreed upon at booking ($75/ton, $95/ton, etc.). Click <strong>&quot;Charge Overage to Card on File&quot;</strong> and the funds deposit directly into your bank account. No chasing checks or awkward calls.
           </p>
+        </div>
+
+        <div className="text-center my-6">
+          <Link href="/signup" className="btn btn-orange">
+            Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+          </Link>
         </div>
 
         {/* Fleet Capacity & Overbooking Fear Reassurance */}
@@ -779,13 +911,18 @@ export default function Home() {
             Worried about taking bookings when your yard is empty?
           </h4>
           <p className="text-sm text-[#475569] leading-relaxed">
-            <strong>Never Get Overbooked:</strong> Enter your available container counts and set your minimum dispatch notice (e.g., 24 or 48 hours). When all bins are booked out, dates automatically black out. You stay in total control of your calendar.
+            <strong>Never Get Overbooked:</strong> Enter your available container counts and set your minimum dispatch notice (e.g., 24 or 48 hours). When every container is booked out, dates automatically black out. You stay in total control of your calendar.
           </p>
         </div>
 
         {/* Visual Customer Receipt and Hauler 100% Payout Preview */}
         <div className="mt-8">
           <CheckoutReceiptPreview />
+        </div>
+        <div className="text-center mt-8">
+          <Link href="/signup" className="btn btn-orange">
+            Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+          </Link>
         </div>
       </section>
 
@@ -889,6 +1026,12 @@ export default function Home() {
       {/* 8.5. Founder Transparency & Personal 1-on-1 Walkthrough */}
       <FounderNoteSection />
 
+      <div className="text-center px-6 py-6">
+        <Link href="/signup" className="btn btn-orange">
+          Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+        </Link>
+      </div>
+
       {/* 9. Uncollapsed Semantic FAQs (Edward Sturm Anti-Pogo & David Quaid Answer Engine) */}
       <section className="faq">
         <h2>Frequently asked questions about roll off dumpster software</h2>
@@ -923,7 +1066,7 @@ export default function Home() {
               What if I don&apos;t have a Stripe account or never processed cards online?
             </h3>
             <p style={{ fontSize: 14, lineHeight: 1.6, color: '#334155' }}>
-              Setting up Stripe Connect takes under 3 minutes directly from your RollOS dashboard. There are <strong>$0 monthly fees</strong> and no setup charges. When a customer pays online with a card, Stripe automatically deducts standard card processing (2.9% + 30¢) at the moment of payment, meaning you never get a surprise bill at the end of the month. Payouts deposit automatically to your business checking account on a 2-day rolling schedule, with optional instant payouts available. RollOS never holds your funds.
+              Setting up Stripe Connect takes under 3 minutes directly from your RollOS dashboard. There are <strong>$0 monthly fees</strong> and no setup charges. When a customer pays online with a card, Stripe deducts standard card processing (2.9% + 30¢) when the payment is processed, meaning you never get a surprise bill at the end of the month. Payouts deposit automatically to your business checking account on a 2-day rolling schedule, with optional instant payouts available. RollOS never holds your funds.
             </p>
           </div>
 
@@ -955,6 +1098,12 @@ export default function Home() {
             <p style={{ fontSize: 14, lineHeight: 1.6, color: '#334155' }}>
               Yes. In your RollOS dashboard settings, you can choose to pass the $12 reservation fee to the customer at checkout or absorb it into your container rental price with one toggle.
             </p>
+          </div>
+
+          <div className="faq-card" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <Link href="/signup" className="btn btn-orange">
+              Start Free in 3 Minutes — No Credit Card <ArrowRight size={15} />
+            </Link>
           </div>
 
           <div className="faq-card">
@@ -993,7 +1142,7 @@ export default function Home() {
               What do the Starter ($29/mo) and Growth ($99/mo) plans include?
             </h3>
             <p style={{ fontSize: 14, lineHeight: 1.6, color: '#334155' }}>
-              The Starter Plan ($29/mo with a 14-day free trial) unlocks offline cash/check logging and 1-way calendar sync via an .ics subscription feed to Google Calendar or Apple Calendar. The Growth Fleet Plan ($99/mo) adds high-value front-office automation: <strong>Missed-Call SMS Auto-Textback</strong> (instantly texts callers a booking link when you miss calls while driving; saving just 2 rentals a month at $450 is $900 in extra bookings, or 3 rentals is $1,350) and the <strong>VIP Contractor Net-30 Portal</strong> (1-click swap requests and automated Net-30 monthly invoicing for roofers ordering 5–15 bins/month), plus multi-truck fleet dispatch.
+              The Starter Plan ($29/mo with a 14-day free trial) unlocks offline cash/check logging and 1-way calendar sync via an .ics subscription feed to Google Calendar or Apple Calendar. The Growth Fleet Plan ($99/mo) adds high-value front-office automation: <strong>Missed-Call SMS Auto-Textback</strong> (instantly texts callers a booking link when you miss calls while driving; saving just 2 rentals a month at $450 is $900 in extra bookings, or 3 rentals is $1,350) and the <strong>VIP Contractor Net-30 Portal</strong> (1-click swaps and automated Net-30 monthly invoicing for roofers ordering 5–15 dumpsters a month), plus multi-truck dispatch.
             </p>
           </div>
 
