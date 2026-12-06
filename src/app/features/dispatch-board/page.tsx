@@ -243,7 +243,7 @@ export default function DispatchBoardFeaturePage() {
             How roll-off dispatch works, from booking to pickup
           </h2>
           <p className="text-sm text-[#556658] leading-relaxed">
-            Every job in RollOS follows the same path, so your office and your drivers always know what comes next. Whether you run a handful of cans or a full waste hauling operation, the workflow below takes a job from the first booking to a closed invoice.
+            Every roll-off job in RollOS follows the same path, so your office and your drivers always know what comes next. Whether you run a handful of cans or a full waste hauling operation, the workflow below takes a job from the first booking to a closed invoice.
           </p>
           <ol className="list-decimal pl-5 space-y-3 text-sm text-[#415346] leading-relaxed">
             <li>
@@ -256,10 +256,10 @@ export default function DispatchBoardFeaturePage() {
               <strong>Assign a container and a driver.</strong> Choose an available container of the right size, then pick the driver who will run the job.
             </li>
             <li>
-              <strong>Dispatch the job.</strong> Once the container and driver are set, dispatching the job marks the container as on site and reserved for that rental.
+              <strong>Dispatch the job.</strong> Once the container and driver are set, dispatching the job reserves the can for that rental.
             </li>
             <li>
-              <strong>See the can on site.</strong> After dispatch, the container shows as on site, so the office can see where every can is without a phone call.
+              <strong>See the can on site.</strong> After dispatch, the can shows as on site, so the office can see where every can is without a phone call.
             </li>
             <li>
               <strong>Send the driver a route link.</strong> The driver receives an expiring route link. There is no app to install and nothing to download.
@@ -297,7 +297,7 @@ export default function DispatchBoardFeaturePage() {
               <strong>A delivery and pickup calendar.</strong> See what is scheduled for each day, so you can spot a crowded day before it becomes a problem.
             </li>
             <li>
-              <strong>Live inventory.</strong> Check which sizes are available before you promise a date, so booking and inventory stay in step. The inventory view shows container availability, and reservations enforce size and date capacity.
+              <strong>Live inventory.</strong> Check which sizes are available before you promise a date, and see at a glance what is out on jobs.
             </li>
             <li>
               <strong>Drivers and route links.</strong> Manage your crew in one place, send secure route links or SMS invites, and use Cancel route links to end a driver&apos;s access immediately.
@@ -323,30 +323,31 @@ export default function DispatchBoardFeaturePage() {
             Roll-off dispatch questions
           </h2>
           <p className="text-sm text-[#556658] leading-relaxed">
-            These are common questions for any operator moving off a whiteboard and a stack of text messages. Each answer describes how the workflow above behaves today.
+            These are common questions for any roll-off operator moving off a whiteboard and a stack of text messages. Each answer describes how the workflow above behaves today.
           </p>
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">Do drivers need to install anything?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              No. Drivers get a route link, so there is no app to install and no app store download. They open the link on a phone and work through the job. The driver can mark the job en route, upload a JPEG or PNG delivery photo under 8 MB, mark it delivered, and later mark it picked up. Each link is signed for that driver and shows only the jobs assigned to them. Links expire the day after the pickup they were sent for, and Cancel route links on the Drivers page ends a driver&apos;s access right away.
+              No. Drivers get a route link, so there is no app to install. They open the link on a phone and work through the job. The driver can mark the job en route, upload a JPEG or PNG delivery photo under 8 MB, mark it delivered, and later mark it picked up. Each link is signed for that driver and shows only the jobs assigned to them. Links expire the day after the pickup they were sent for, and Cancel route links on the Drivers page ends a driver&apos;s access right away.
             </p>
           </div>
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">How is double-booking prevented?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              Reservations enforce size and date capacity, so a size that is already out on jobs cannot be promised again for the same dates. Online booking and your physical inventory stay in step. Each booking key is unique, and reservations use locks so two people cannot claim the last can of a size at the same moment. Booking dates remain the rental dates used for invoicing, so if a pickup runs late, update the pickup date to the actual rental end before you invoice.
+              Reservations enforce size and date capacity, so a size that is already out on jobs cannot be promised again for the same dates. Online booking and your physical inventory stay in step. Reservations also use locks, so two people cannot claim the last can of a size at the same moment.
             </p>
           </div>
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">What happens to a can after pickup?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              When the job is marked picked up, the container returns to available inventory and is ready to assign to the next job. After pickup you enter the actual tonnage and close the invoice. Tonnage is entered manually, and dump-ticket OCR is not part of the product today. Extra days and tons use the pricing agreed at booking, so later pricing edits do not change earlier rentals.
+              When the job is marked picked up, the container returns to available inventory and is ready to assign to the next job. After pickup you enter the actual tonnage and close the invoice, which finishes billing for that rental. Tonnage is entered manually. Extra days and tons use the pricing agreed at booking, so later pricing edits do not change earlier rentals.
             </p>
           </div>
           <div>
             <h3 className="text-lg font-bold text-[#1f2d26] mb-1">How are swaps handled?</h3>
             <p className="text-sm text-[#556658] leading-relaxed">
-              A swap runs as a single ticket. It links the new bin serial number and routes the full can to the dump, so the drop and the pull stay together on one job. Construction contractors often fill a large dumpster and need an immediate replacement, and a swap covers that without booking two separate jobs.            </p>
+              A swap runs as a single ticket. It links the new bin serial number and routes the full can to the dump, so the drop and the pull stay together on one job. Construction contractors often fill a large dumpster and need an immediate replacement, and a swap covers that without booking two separate jobs.
+            </p>
           </div>
         </div>
       </section>
