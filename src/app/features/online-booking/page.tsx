@@ -87,17 +87,17 @@ export default function OnlineBookingFeaturePage() {
           <div className="rounded-2xl overflow-hidden border border-[#e5ebd9]">
             <ClickableImage
               src="/images/screenshots/dumpster-booking-software-checkout.png"
-              alt="Dumpster booking software checkout with container sizes, delivery pricing and order summary"
-              width={1440}
+              alt="Dumpster booking software checkout with container sizes and rental pricing"
+              width={914}
               height={900}
               priority
               className="w-full h-auto object-cover"
               badge="24/7 Booking Widget"
-              caption="Live demo checkout: container sizing with delivery pricing and order summary."
+              caption="Live demo checkout: container sizing with rental pricing."
             />
           </div>
           <div className="p-3 text-center text-xs text-[#6e8071]">
-            Live demo checkout: container sizing with delivery pricing and order summary. (Click to inspect full resolution)
+            Live demo checkout: container sizing with rental pricing. (Click to inspect full resolution)
           </div>
           <div className="p-3 text-center text-xs text-[#6e8071]">
             Watch a demo booking land at 9:15 PM with the phone untouched:{' '}
@@ -129,7 +129,7 @@ export default function OnlineBookingFeaturePage() {
             Engineered Specifically for Roll-Off Container Rentals
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
-            Generic e-commerce tools like Shopify or WooCommerce cannot handle delivery zones, container inventory, rental day limits, and scale slip overages. RollOS was built from scratch for dumpster fleets. Booking management stays in one place: every order, waiver, and payment lands on your dispatch board the moment checkout completes.
+            Generic e-commerce tools like Shopify or WooCommerce cannot handle delivery zones, container inventory, rental day limits, and scale slip overages. RollOS was built from scratch for dumpster fleets. Booking management stays in one place: every order, with its waiver and payment, shows up on your dispatch board.
           </p>
         </div>
 
