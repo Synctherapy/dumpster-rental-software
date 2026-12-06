@@ -129,7 +129,7 @@ export default function OnlineBookingFeaturePage() {
             Engineered Specifically for Roll-Off Container Rentals
           </h2>
           <p className="text-xs md:text-sm text-[#556658] mt-2">
-            Generic e-commerce tools like Shopify or WooCommerce cannot handle delivery zones, container inventory, rental day limits, and scale slip overages. RollOS was built from scratch for dumpster fleets. Booking management stays in one place: every order, with its waiver and payment, shows up on your dispatch board.
+            Generic e-commerce tools like Shopify or WooCommerce cannot handle delivery zones, container inventory, rental day limits, and scale slip overages. RollOS was built from scratch for dumpster fleets. Booking management stays in one place: every booking becomes a job on your dispatch board, waiver and payment attached.
           </p>
         </div>
 
@@ -223,6 +223,21 @@ export default function OnlineBookingFeaturePage() {
               <br />
               <code className="text-[#fed7aa]">https://rolloffdumpstersoftware.com/book/your-company</code>
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Mid-page CTA */}
+      <section className="max-w-5xl mx-auto px-6 py-8">
+        <div className="p-6 bg-[#eef3e6] border border-[#d2dec3] rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-sm font-bold text-[#1f2d26]">See the booking widget take a real order.</p>
+          <div className="flex items-center gap-4">
+            <Link href="/book/greenline" className="btn btn-secondary text-xs py-3 px-5 font-bold">
+              Test Live Checkout Demo
+            </Link>
+            <Link href="/signup" className="btn btn-orange text-xs py-3 px-5 font-bold">
+              Start Free Demo
+            </Link>
           </div>
         </div>
       </section>
