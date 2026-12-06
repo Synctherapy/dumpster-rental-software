@@ -96,7 +96,7 @@ export default function DispatchBoardFeaturePage() {
           Roll off dispatch software that replaces the dry-erase whiteboard.
         </h1>
         <p className="text-lg text-[#556658] leading-relaxed mb-8 max-w-3xl">
-          Stop juggling text message chains, lost post-it notes, and guessing which driver has can #14: RollOS is roll off dispatch software that gives you a clean visual dispatch board where you can see every container, reorder driver jobs with drag-and-drop ease, and dispatch runs in seconds.
+          Tired of text message chains, lost post-it notes, and wondering which driver has can #14? RollOS is roll off dispatch software that gives you a clean visual dispatch board where you can see every container, reorder driver jobs with drag-and-drop ease, and dispatch runs in seconds.
         </p>
 
         {/* Primary CTA Buttons */}
@@ -278,12 +278,12 @@ export default function DispatchBoardFeaturePage() {
           <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
             <ClickableImage
               src="/images/screenshots/dumpster-rental-online-booking-system.png"
-              alt="Dumpster rental online booking system feeding jobs into roll off dispatch software"
+              alt="Bookings list in RollOS roll off dispatch software showing size, dates, driver, and status"
               width={1440}
               height={900}
               className="w-full h-auto object-cover"
-              badge="Online Booking"
-              caption="Online booking: choose a dumpster size and dates, and the job lands on the board ready to assign."
+              badge="Bookings List"
+              caption="Bookings list: every job with its size, dates, driver, and status in one searchable view."
             />
           </div>
           <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
@@ -300,7 +300,7 @@ export default function DispatchBoardFeaturePage() {
           <div className="rounded-2xl overflow-hidden border border-[#d8e2cf] shadow-md">
             <ClickableImage
               src="/images/screenshots/dumpster-rental-tonnage-invoice-scale-ticket.png"
-              alt="Dumpster rental tonnage invoice with actual tons from the scale ticket"
+              alt="Dumpster rental tonnage invoice with the actual tons entered after pickup"
               width={1440}
               height={900}
               className="w-full h-auto object-cover"
