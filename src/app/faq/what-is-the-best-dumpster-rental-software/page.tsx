@@ -6,7 +6,6 @@ import { Footer } from '@/components/footer';
 import { ClickableImage } from '@/components/ui/clickable-image';
 import { splitIntoParagraphs } from '@/lib/prose';
 
-const QUESTION = 'What Is the Best Dumpster Rental Software?';
 const SLUG = 'what-is-the-best-dumpster-rental-software';
 
 export const metadata = {
@@ -19,7 +18,7 @@ export const metadata = {
 };
 
 const BODY =
-  'If you are asking what is the best dumpster rental software for a 1 to 25+ truck hauler, pick a system that takes bookings and payments 24/7, tracks every container on a dispatch board, texts drivers their jobs without an app install, and bills overage tonnage from landfill scale tickets. RollOS includes all four workflows on every plan, including a $0 Free plan where the customer pays a $12 reservation fee per online booking. Homeowners finish an online booking in about 60 seconds, drivers open a one-tap SMS job link, and office staff turn scale ticket weights into overage invoices. Whatever tool small hauling crews evaluate, test it on live deliveries and pickups before signing a contract.';
+  'If you are asking what is the best dumpster rental software for a 1 to 25+ truck hauler, pick a platform that takes online bookings and payments 24/7, tracks every container on a dispatch board, texts your driver each job without an app install, and handles scale ticket invoicing. RollOS includes all four workflows on every plan, including a $0 Free tier where the customer pays a $12 reservation fee per online order. Homeowners complete online booking in about 60 seconds, field crews open a one-tap SMS link, and office staff streamline overage billing from landfill scale tickets. iCANS runs $99 to $159 a month with a mobile app, while Docket and ServiceCore offer quote-only per-truck solutions. Whatever management software your business evaluates for fleet operations, test the tools on live deliveries and pickups before signing a contract.';
 
 export default function Page() {
   return (
@@ -31,7 +30,7 @@ export default function Page() {
           items={[
             { name: 'Home', item: '/' },
             { name: 'FAQ', item: '/faq' },
-            { name: QUESTION, item: `/faq/${SLUG}` },
+            { name: 'Best Software Guide', item: `/faq/${SLUG}` },
           ]}
         />
 
@@ -63,43 +62,60 @@ export default function Page() {
         <section className="mt-6 max-w-2xl">
           <div className="pb-3">
             <h2 className="text-xl md:text-2xl font-bold text-[#20302a] tracking-tight">
-              Top Features Every Roll-Off Waste Management Platform Needs
+              Core Features of Roll Off Dumpster Management Software
             </h2>
           </div>
           <ul className="list-disc pl-5 space-y-2 text-base text-[#374a3e] leading-relaxed">
             <li>
-              <strong className="text-[#1f2d26]">Self-serve website booking:</strong> let customers
-              and contractors check dumpster availability, pick 10 to 40 yard container sizes,
-              choose delivery dates, and pay upfront with credit cards and receipts.
+              <strong className="text-[#1f2d26]">Self-serve booking software and payments:</strong>{' '}
+              let contractors and homeowners check live availability, choose 10 to 40 yard roll-off
+              bin sizes, lock delivery scheduling, and complete card payments with order management
+              and instant receipts.
             </li>
             <li>
-              <strong className="text-[#1f2d26]">Visual scheduling calendar:</strong> replace
-              spreadsheets and whiteboards by managing dumpster dispatching and yard inventory
-              management across booked, delivered, and pickup stages.
+              <strong className="text-[#1f2d26]">Visual scheduling and inventory tracking:</strong>{' '}
+              replace spreadsheets and whiteboards with a single container tracking and yard
+              management system on one cloud platform covering booked, delivered, and pickup jobs.
             </li>
             <li>
-              <strong className="text-[#1f2d26]">SMS driver alerts:</strong> send turn-by-turn
-              navigation, drop-off placement notes, and photo capture in any mobile browser with
-              zero app install.
+              <strong className="text-[#1f2d26]">Browser-based SMS software tools for drivers:</strong>{' '}
+              send turn-by-turn routes, drop-off placement notes, and photo capture with zero app
+              install, giving your hauling business higher fleet management efficiency, smoother
+              daily operations, and live support.
             </li>
             <li>
-              <strong className="text-[#1f2d26]">Scale ticket invoicing:</strong> enter weight
-              against the tonnage allowance and calculate extra rental days and dumpster overages
-              from rates locked at booking.
+              <strong className="text-[#1f2d26]">Scale ticket invoicing and overages:</strong> enter
+              landfill weights against each allowance to streamline tonnage fees and extra day
+              charges for fleet accounts from rates locked at checkout.
             </li>
           </ul>
 
-          <div className="mt-6 bg-white p-3 rounded-2xl border border-[#dde4d4] shadow-sm">
-            <div className="rounded-xl overflow-hidden border border-[#e5ebd9]">
-              <ClickableImage
-                src="/images/screenshots/roll-off-dumpster-dispatch-board-software.png"
-                alt="What is the best dumpster rental software: RollOS live dispatch board showing roll-off containers and driver jobs"
-                width={1440}
-                height={900}
-                className="w-full h-auto object-cover"
-                badge="Live Board"
-                caption="RollOS live board showing active dumpster units, scheduled drops, and driver jobs."
-              />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+            <div className="bg-white p-3 rounded-2xl border border-[#dde4d4] shadow-sm">
+              <div className="rounded-xl overflow-hidden border border-[#e5ebd9]">
+                <ClickableImage
+                  src="/images/screenshots/roll-off-dumpster-dispatch-board-software.png"
+                  alt="What is the best dumpster rental software: RollOS live dispatch board showing roll-off containers and scheduled drops"
+                  width={1440}
+                  height={900}
+                  className="w-full h-auto object-cover"
+                  badge="Live Board"
+                  caption="RollOS live board showing active containers, scheduled drops, and driver routes."
+                />
+              </div>
+            </div>
+            <div className="bg-white p-3 rounded-2xl border border-[#dde4d4] shadow-sm">
+              <div className="rounded-xl overflow-hidden border border-[#e5ebd9]">
+                <ClickableImage
+                  src="/images/screenshots/dumpster-rental-online-booking-system.png"
+                  alt="RollOS 24/7 self-serve container booking portal and upfront card payment checkout"
+                  width={1440}
+                  height={900}
+                  className="w-full h-auto object-cover"
+                  badge="Online Booking"
+                  caption="24/7 self-serve booking portal with upfront card payments and receipts."
+                />
+              </div>
             </div>
           </div>
         </section>
@@ -107,24 +123,25 @@ export default function Page() {
         <section className="mt-8 max-w-2xl">
           <div className="pb-3">
             <h2 className="text-xl md:text-2xl font-bold text-[#20302a] tracking-tight">
-              How Software for Dumpster Rental Companies Compares
+              Comparing Fleet Management and Service Platforms
             </h2>
           </div>
           <ul className="list-disc pl-5 space-y-2 text-base text-[#374a3e] leading-relaxed">
             <li>
               <strong className="text-[#1f2d26]">RollOS:</strong> transparent pricing at $0 Free,
-              $29 Starter, or $99 Growth monthly for 1 to 25+ trucks, with a 3-minute setup, $12
-              customer fee on online orders, a 14-day free trial on Starter, and $10/mo Winter Yard
-              Hold.
+              $29 Starter, or $99 Growth per month for 1 to 25+ trucks, with a 3-minute setup, $12
+              customer fee on web orders, phone support, a 14-day free trial on Starter, and $10/mo
+              Winter Yard Hold for seasonal trucking companies.
             </li>
             <li>
-              <strong className="text-[#1f2d26]">iCANS:</strong> $99 to $159 a month pricing,
-              pairing scheduling tools with a separate mobile app for drivers.
+              <strong className="text-[#1f2d26]">iCANS:</strong> $99 to $159 a month platform pairing
+              scheduling features and dispatch tools with field solutions and a separate mobile app
+              for fleet support.
             </li>
             <li>
               <strong className="text-[#1f2d26]">Docket and ServiceCore:</strong> quote-only,
-              per-truck solutions with custom quotes; Docket and ServiceCore add multi-stop route
-              planning for larger fleets.
+              per-truck business solutions offering route optimization and back-office service
+              features for larger haulers.
             </li>
           </ul>
 
